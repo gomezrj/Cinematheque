@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Cinémathèque · Lausanne screening calendar</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f5f7;--paper:#fff;--line:#e3e3e8;--ink:#1c1c1e;--muted:#66666e;--accent:#c52939;--tint:#fff0f1;--blue:#0063ca;--warn:#805311;--amber:#fff5de;--shadow:0 3px 14px #14141b06}
+@media(prefers-color-scheme:dark){:root{--bg:#171719;--paper:#232326;--line:#39393d;--ink:#fafafd;--muted:#b3b3be;--accent:#ff7882;--tint:#48262b;--blue:#6bb0ff;--warn:#ffd17d;--amber:#473920;--shadow:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(1120px,95vw);margin:auto;padding:clamp(16px,4vh,50px) 0 20px;height:100vh;height:100dvh;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{border:0;background:none;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,p,dl,dd{margin:0}
+header,.title,.meta,.actions,.stamp,.monthbar,.row,.tag,.foot,.tools{display:flex;align-items:center}
+header,.stamp,.tools,.foot{justify-content:space-between;gap:14px}
+.title{gap:14px}
+h1{font-weight:700;font-size:32px;letter-spacing:-1.25px;line-height:1.15}
+small,.muted,.foot{color:var(--muted);font-size:13px}
+.icon{width:49px;height:49px;border-radius:12px;box-shadow:0 2px 5px #1111;border:1px solid var(--line);background:var(--paper);overflow:hidden;display:grid;place-items:center;flex:none}
+.icon strong{background:#ce2638;color:#fff;font-size:10px;line-height:16px;text-transform:uppercase;letter-spacing:1px;text-align:center;width:100%;align-self:start}
+.icon span{font-size:24px;line-height:30px;font-weight:500;align-self:start;letter-spacing:-1px}
+.stamp{color:var(--muted);font-size:13px;gap:8px}
+.subscribe,.launch{background:#be2537;color:white;font-weight:560;font-size:14px;line-height:20px;padding:9px 16px;border-radius:10px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.subscribe:hover,.launch:hover{background:#a41e2e;text-decoration:none}
+.subscribe svg{width:16px;height:16px}
+dialog{border:1px solid var(--line);border-radius:18px;max-width:min(445px,92vw);padding:26px;color:var(--ink);background:var(--paper);box-shadow:0 18px 50px #0003}
+dialog::backdrop{background:#10101673;backdrop-filter:blur(3px)}
+dialog h2{margin:0 22px 14px 0;font-size:23px}
+dialog p{margin:12px 0}
+dialog .close{position:absolute;right:14px;top:12px;font-size:23px;color:var(--muted);width:30px;height:30px}
+.copy{display:flex;gap:10px;margin:10px 0}
+.copy input{min-width:0;flex:1;border-radius:8px;background:var(--bg);border:1px solid var(--line);padding:8px}
+.copy button{color:var(--blue);font-weight:550}
+[hidden]{display:none!important}
+.tools,.monthbar{max-width:100%}
+.monthbar{overflow-x:auto;white-space:nowrap}
+.tools{margin:24px 0 15px;font-size:14px}
+.monthbar{padding:3px;border-radius:10px;background:color-mix(in srgb,var(--ink) 7%,transparent);gap:2px}
+.monthbar button{font-weight:500;padding:6px 16px;border-radius:7px}
+.monthbar button[aria-pressed=true]{background:var(--paper);color:var(--accent);box-shadow:0 1px 4px #1112}
+.filters{display:flex;align-items:center;gap:10px;min-width:0}
+select,.search{height:36px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:0 10px}
+.search{display:flex;align-items:center;gap:6px;color:var(--muted)}
+.search input{background:transparent;border:0;height:100%;min-width:0;width:235px;color:var(--ink);font-size:14px}
+.layout{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1.09fr;gap:18px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);min-width:0;overflow:auto;scrollbar-width:thin}
+.day{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;font-size:13px;font-weight:600;background:var(--paper);border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:10px 20px}
+.day:first-child{border-top:none}
+.day span{color:var(--muted);font-weight:400}
+.row{padding:13px 20px;width:100%;text-align:left;gap:15px;min-width:0}
+.row+.row{border-top:1px solid color-mix(in srgb,var(--line) 54%,transparent)}
+.when{display:grid;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;flex:none}
+.when span{font-size:12px;color:var(--muted)}
+.row:hover{background:var(--bg)}
+.row[aria-pressed=true]{background:var(--tint)}
+.row[aria-pressed=true] b,.row[aria-pressed=true] .when{color:var(--accent)}
+.film{flex:1;min-width:0;border-left:3px solid var(--accent);padding-left:12px}
+.film b{display:block;font-size:15px;font-weight:590;line-height:1.25;letter-spacing:-.15px}
+.film small{display:block;font-size:12px;margin-top:3px}
+.cap{font-size:11px;letter-spacing:.02em;white-space:nowrap;color:var(--muted);font-weight:500}
+#detail{padding:24px 30px 30px}
+.tag{gap:7px;font-size:14px;font-weight:550;letter-spacing:-.12px}
+.event-badge{display:inline-block;vertical-align:middle;background:var(--ink);color:var(--paper);font-size:11px;line-height:17px;font-weight:600;letter-spacing:0;border-radius:5px;padding:0 6px}
+.film .event-badge{margin-left:7px}
+.meta{gap:6px;flex-wrap:wrap}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.meta{justify-content:space-between;font-size:13px}
+h2{font-size:29px;line-height:1.14;letter-spacing:-.8px;margin:21px 0 7px;overflow-wrap:anywhere}
+.time{font-weight:500;font-variant-numeric:tabular-nums}
+.where{display:flex;align-items:start;gap:10px;margin-top:17px;font-size:14px}
+.where svg{margin-top:1px;flex:none;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:21px 0}
+dl{display:grid;grid-template-columns:92px 1fr;gap:8px 14px;font-size:14px;overflow-wrap:anywhere}
+dt{color:var(--muted)}
+dd:nth-of-type(-n+2){font-weight:600}
+.notice{color:var(--warn);background:var(--amber);border-radius:9px;padding:11px 14px;font-size:13px;margin-top:16px}
+.short{margin-top:16px;font-size:14px;border-left:2px solid var(--line);padding-left:14px;white-space:pre-line}
+.actions{flex-wrap:wrap;gap:12px 22px;font-size:14px;font-weight:500}
+details{margin-top:20px;font-size:13px;color:var(--muted)}
+summary{cursor:pointer}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:14px;border-radius:8px;color:var(--ink)}
+.foot{padding:14px 4px 0;font-size:12px}
+.empty{padding:32px;color:var(--muted);font-size:14px}
+#back{display:none}
+@media(max-width:970px){.tools{flex-wrap:wrap;margin:16px 0 12px}.filters{flex:1}.search{flex:1}.search input{width:100%}.monthbar button{padding:6px 11px}.layout{gap:12px}#detail{padding:20px}.row{gap:10px;padding:12px}.cap{display:none}.stamp{font-size:12px}.foot{font-size:11px}}
+@media(max-width:760px){.tools,.filters{display:grid;width:100%;gap:9px}.filters{grid-template-columns:minmax(0,1fr) auto}.monthbar button{flex:1;font-size:12px;white-space:nowrap;padding:6px 3px}.monthbar{overflow-x:auto}.stamp{display:none}h1{font-size:26px}.title{gap:11px}.icon{width:44px;height:44px}.icon span{font-size:21px;line-height:26px}.layout{display:flex}.panel{width:100%}#detail{display:none}main{width:100%;padding:16px 12px 12px}.opened #detail{display:block}.opened #list,.opened .tools,.opened header{display:none}.opened #back{display:block;text-align:left;color:var(--blue);padding:0 0 14px}.foot{align-items:start;flex-wrap:wrap;gap:4px;font-size:11px}.search input{font-size:16px}select{max-width:138px}.cap{display:block}dl{grid-template-columns:75px 1fr}h2{font-size:25px}.time{font-size:14px}.row{padding:14px 12px}}
+@media(max-width:760px){.subscribe{font-size:13px;padding:8px 11px}.subscribe svg{display:none}header{gap:6px}.title small{font-size:11px}.foot span:last-child{font-size:10px}.foot{padding-top:9px}.title{gap:8px}}
+@media(max-width:380px){.title .icon{display:none}.title h1{font-size:24px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="title"><div class="icon" aria-hidden="true"><strong id="month"></strong><span id="num"></span></div><div><h1>Cinémathèque</h1><small id="range"></small></div></div>
+<div class="actions">
+<span class="stamp">Lausanne, Switzerland</span>
+<button class="subscribe" id="subscribe" aria-haspopup="dialog"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><rect x="2" y="4" width="16" height="14" rx="3"/><path d="M6 2v4m8-4v4M2 8h16m-8 2v6m-3-3h6"/></svg>Subscribe</button>
+</div>
+</header>
+<section class="tools" aria-label="Filter the programme">
+<nav class="monthbar" aria-label="Month"></nav>
+<div class="filters">
+<label class="search">
+<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+<input type="search" id="query" placeholder="Film, director, cycle…" aria-label="Search the programme">
+</label>
+<select id="filter" aria-label="Filter sessions"><option value="">All sessions</option><option value="event">Events only</option><option value="flag">Check audio</option><option value="short">With shorts</option><optgroup label="Subtitles" id="subs"></optgroup><optgroup label="Audio" id="audio"></optgroup></select>
+</div>
+</section>
+<button id="back">‹ &nbsp; All sessions</button>
+<div class="layout">
+<section class="panel" id="list" aria-label="Sessions by day" tabindex="0"></section>
+<article class="panel" id="detail" aria-label="Event details" aria-live="polite"></article>
+</div>
+<div class="foot"><span id="count" role="status"></span><span>Lausanne time · Estimated ends · Unofficial <a href="https://live.cinematheque.ch/?interval=all" target="_blank" rel="noreferrer">programme ↗</a></span></div>
+</main>
+<dialog id="subscription" aria-labelledby="subscribeTitle">
+<button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+<h2 id="subscribeTitle">Subscribe to Cinémathèque</h2>
+<p>Follow all screenings in Apple Calendar. The programme updates daily, including when your Mac is off. Filters only affect this page.</p>
+<div id="online" hidden>
+<a id="launch" class="launch">Open in Apple Calendar ↗</a>
+<p>On Mac, choose <strong>iCloud</strong> as the location to see the same subscription on your iPhone.</p>
+<label for="feed" class="muted">Or copy the subscription URL</label>
+<div class="copy"><input id="feed" readonly><button id="copy">Copy</button></div>
+</div>
+<p class="notice" id="offline">This local preview has no public address. Open the published GitHub Pages site to subscribe.</p>
+<p id="checked" class="muted"></p>
+</dialog>
+<script>
+"use strict";
+const shows=__RECORDS__;
+const asof="__ASOF__";
+const $=selector=>document.querySelector(selector);
+const list=$("#list"),detail=$("#detail"),filter=$("#filter"),query=$("#query"),main=$("main");
+function fmt(date,options){return new Date(date+"T12:00:00").toLocaleDateString("en-GB",options)}
+function el(parent,tag,value,cls){
+  const n=document.createElement(tag);
+  if(value!=null)n.textContent=value;
+  if(cls)n.className=cls;
+  parent.append(n);return n;
+}
+function link(parent,url,label){
+  const a=el(parent,"a",label+" ↗");a.href=url;a.target="_blank";a.rel="noreferrer";return a;
+}
+const dayFmt={weekday:"long",day:"numeric",month:"long"};
+const showDate={day:"numeric",month:"short",year:"numeric"};
+$("#checked").textContent="Programme checked "+fmt(asof,showDate)+". Confirm changes on the cinema’s website.";
+$("#subscribe").onclick=()=>$("#subscription").showModal();
+if(location.protocol==="https:"||location.protocol==="http:"){
+  const url=new URL("cinematheque.ics",location.href);
+  $("#feed").value=url.href;
+  $("#launch").href="webcal://"+url.host+url.pathname;
+  $("#offline").hidden=true;$("#online").hidden=false;
+  $("#copy").onclick=async()=>{
+    try{await navigator.clipboard.writeText(url.href);$("#copy").textContent="Copied"}
+    catch{$("#feed").focus();$("#feed").select();$("#copy").textContent="Press ⌘C"}
+  };
+}
+$("#range").textContent=fmt(asof,showDate)+" – "+fmt(shows.at(-1).date,showDate);
+$("#month").textContent=fmt(asof,{month:"short"});
+$("#num").textContent=asof.slice(-2);
+let month="",active=shows.find(s=>s.hasEvent&&s.tickets)||shows[0];
+const normalize=str=>str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/’/g,"'");
+const monthButtons=[];
+for(const key of ["",...new Set(shows.map(s=>s.date.slice(0,7)))]){
+  const button=el($(".monthbar"),"button",key?fmt(key+"-01",{month:"short",year:"numeric"}):"All dates");
+  button.onclick=()=>{month=key;active=null;render()};
+  monthButtons.push([button,key]);
+}
+function tracks(s,field){
+  return s.fields[field].replace(/ \(.*\)$/,"").split(", ");
+}
+for(const [field,group] of [["Subtitles","#subs"],["Audio","#audio"]]){
+  for(const value of [...new Set(shows.flatMap(s=>tracks(s,field)))].sort()){
+    if(value==="Original version"||value==="language unspecified")continue;
+    const label=field==="Audio"?"Audio · ":"Subs · ";
+    el($(group),"option",label+value).value=field+"|"+value;
+  }
+}
+function matches(s){
+  if(!s.date.startsWith(month))return false;
+  const [field,value]=filter.value.split("|");
+  if(field==="event"&&!s.hasEvent)return false;
+  if(field==="flag"&&!s.warning||field==="short"&&!s.shorts.length)return false;
+  if(value&&!tracks(s,field).includes(value))return false;
+  return normalize([s.title,s.venue,...Object.values(s.fields),...s.shorts].join(" ")).includes(normalize(query.value.trim()));
+}
+function inspect(s){
+  detail.replaceChildren();detail.scrollTop=0;
+  if(!s){el(detail,"p","Try another search or filter.","empty");return}
+  const meta=el(detail,"div",null,"meta"),tag=el(meta,"div",null,"tag");
+  el(tag,"span",null,"dot");el(tag,"span","Cinémathèque");
+  if(s.hasEvent)el(tag,"span","Event","event-badge");
+  el(meta,"span","Free time  ·  No alerts","muted");
+  el(detail,"h2",s.title);
+  el(detail,"p",fmt(s.date,{...dayFmt,year:"numeric"})+"  ·  "+s.start+"–"+s.end,"time");
+  const place=el(detail,"div",null,"where");
+  place.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>';
+  const loc=el(place,"div");el(loc,"p",s.venue);el(loc,"p",s.address,"muted");
+  el(detail,"hr");const dl=el(detail,"dl");
+  for(const [key,value] of Object.entries(s.fields)){el(dl,"dt",key);el(dl,"dd",value)}
+  if(s.warning)el(detail,"p",s.warning,"notice");
+  for(const item of s.shorts){
+    const lines=item.split("\n"),url=lines.pop(),block=el(detail,"div",null,"short");
+    el(block,"b",lines.shift());el(block,"p",lines.join("\n"));link(block,url,"Short film");
+  }
+  el(detail,"hr");const actions=el(detail,"div",null,"actions");
+  if(s.tickets)link(actions,s.tickets,"Tickets");
+  link(actions,s.film,"Film information");
+  const notes=el(detail,"details");el(notes,"summary","View exact calendar notes");el(notes,"pre",s.notes);
+}
+function render(){
+  for(const [button,key] of monthButtons)button.setAttribute("aria-pressed",String(month===key));
+  const rows=shows.filter(matches);
+  if(!rows.includes(active))active=rows[0];
+  list.replaceChildren();list.scrollTop=0;
+  const days=new Map();
+  for(const s of rows){if(!days.has(s.date))days.set(s.date,[]);days.get(s.date).push(s)}
+  $("#count").textContent=rows.length+" of "+shows.length+" sessions  ·  "+days.size+" "+(days.size===1?"day":"days");
+  if(!rows.length)el(list,"p","No matching screenings.","empty");
+  for(const [date,items] of days){
+    const day=el(list,"div",fmt(date,dayFmt),"day");el(day,"span",String(items.length));
+    for(const s of items){
+      const row=el(list,"button",null,"row");
+      row.setAttribute("aria-pressed",String(s===active));
+      row.setAttribute("aria-label",fmt(date,dayFmt)+", "+s.start+", "+s.title+", "+s.room+(s.hasEvent?", Event":""));
+      const when=el(row,"span",s.start,"when");el(when,"span",s.end);
+      const film=el(row,"span",null,"film"),title=el(film,"b",s.title);
+      if(s.hasEvent)el(title,"span","Event","event-badge");
+      const audio=s.fields.Audio.includes("unspecified")?"Original version":s.fields.Audio;
+      const subs=s.fields.Subtitles==="Not listed"?"Subtitles unlisted":s.fields.Subtitles+" subs";
+      el(film,"small",audio+" · "+subs+(s.shorts.length?" · + short":""));
+      el(row,"span",s.room,"cap");
+      row.onclick=()=>{
+        const old=list.querySelector('[aria-pressed="true"]');if(old)old.setAttribute("aria-pressed","false");
+        row.setAttribute("aria-pressed","true");active=s;inspect(s);
+        if(matchMedia("(max-width:760px)").matches){main.classList.add("opened");$("#back").focus()}
+      };
+    }
+  }
+  inspect(active);
+}
+$("#back").onclick=()=>{main.classList.remove("opened");list.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true})};
+filter.onchange=query.oninput=()=>{active=null;render()};
+render();
+</script>
+</body>
+</html>
