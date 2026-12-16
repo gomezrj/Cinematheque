@@ -1,0 +1,62 @@
+name: Update calendar and website
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *" # Daily at 04:17 UTC
+
+permissions: {}
+
+concurrency:
+  group: cinematheque-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - name: Install and test
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest -v
+      - name: Refresh and validate the programme
+        run: python build.py --refresh --site
+      - name: Save the calendar and website for the next update
+        run: |
+          git add -- site/index.html site/cinematheque.ics
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh the Lausanne screening programme"
+            git push origin "HEAD:${GITHUB_REF}"
+          fi
+      - name: Include only the two public files
+        run: |
+          mkdir -p "$RUNNER_TEMP/public"
+          cp site/index.html site/cinematheque.ics "$RUNNER_TEMP/public/"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish the website and subscription
+        id: publish
+        uses: actions/deploy-pages@v5
