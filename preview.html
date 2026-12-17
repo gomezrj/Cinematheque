@@ -81,6 +81,9 @@ dl{display:grid;grid-template-columns:92px 1fr;gap:8px 14px;font-size:14px;overf
 dt{color:var(--muted)}
 dd:nth-of-type(-n+2){font-weight:600}
 .notice{color:var(--warn);background:var(--amber);border-radius:9px;padding:11px 14px;font-size:13px;margin-top:16px}
+#stale a{color:inherit;text-decoration:underline}
+#stamp{font-variant-numeric:tabular-nums}
+@media(max-width:760px){.opened #stale{margin:0 0 12px}.foot{justify-content:space-between}}
 .short{margin-top:16px;font-size:14px;border-left:2px solid var(--line);padding-left:14px;white-space:pre-line}
 .actions{flex-wrap:wrap;gap:12px 22px;font-size:14px;font-weight:500}
 details{margin-top:20px;font-size:13px;color:var(--muted)}
@@ -104,6 +107,9 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg
 <button class="subscribe" id="subscribe" aria-haspopup="dialog"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><rect x="2" y="4" width="16" height="14" rx="3"/><path d="M6 2v4m8-4v4M2 8h16m-8 2v6m-3-3h6"/></svg>Subscribe</button>
 </div>
 </header>
+<div id="stale" class="notice" role="status" hidden>
+  <span id="staleText"></span> <a href="https://live.cinematheque.ch/?interval=all" target="_blank" rel="noreferrer">Check the cinema’s programme ↗</a>
+</div>
 <section class="tools" aria-label="Filter the programme">
 <nav class="monthbar" aria-label="Month"></nav>
 <div class="filters">
@@ -119,12 +125,12 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg
 <section class="panel" id="list" aria-label="Sessions by day" tabindex="0"></section>
 <article class="panel" id="detail" aria-label="Event details" aria-live="polite"></article>
 </div>
-<div class="foot"><span id="count" role="status"></span><span>Lausanne time · Estimated ends · Unofficial <a href="https://live.cinematheque.ch/?interval=all" target="_blank" rel="noreferrer">programme ↗</a></span></div>
+<div class="foot"><span id="count" role="status"></span><span id="stamp"></span><span>Lausanne time · Estimated ends · Unofficial <a href="https://live.cinematheque.ch/?interval=all" target="_blank" rel="noreferrer">programme ↗</a></span></div>
 </main>
 <dialog id="subscription" aria-labelledby="subscribeTitle">
 <button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
 <h2 id="subscribeTitle">Subscribe to Cinémathèque</h2>
-<p>Follow all screenings in Apple Calendar. The programme updates daily, including when your Mac is off. Filters only affect this page.</p>
+<p>Follow all screenings in Apple Calendar. Updates are scheduled twice a day, even when your Mac is off. Filters only affect this page.</p>
 <div id="online" hidden>
 <a id="launch" class="launch">Open in Apple Calendar ↗</a>
 <p>On Mac, choose <strong>iCloud</strong> as the location to see the same subscription on your iPhone.</p>
@@ -136,8 +142,9 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg
 </dialog>
 <script>
 "use strict";
-const shows=__RECORDS__;
+const programme=__RECORDS__;
 const asof="__ASOF__";
+const checkedAt=Date.parse("__CHECKED_AT__");
 const $=selector=>document.querySelector(selector);
 const list=$("#list"),detail=$("#detail"),filter=$("#filter"),query=$("#query"),main=$("main");
 function fmt(date,options){return new Date(date+"T12:00:00").toLocaleDateString("en-GB",options)}
@@ -152,7 +159,19 @@ function link(parent,url,label){
 }
 const dayFmt={weekday:"long",day:"numeric",month:"long"};
 const showDate={day:"numeric",month:"short",year:"numeric"};
-$("#checked").textContent="Programme checked "+fmt(asof,showDate)+". Confirm changes on the cinema’s website.";
+const zurich=new Intl.DateTimeFormat("en-GB",{
+  timeZone:"Europe/Zurich",year:"numeric",month:"2-digit",day:"2-digit",
+  hourCycle:"h23",hour:"2-digit",minute:"2-digit"
+});
+function localTime(instant){
+  const p=Object.fromEntries(zurich.formatToParts(instant).map(({type,value})=>[type,value]));
+  return {date:p.year+"-"+p.month+"-"+p.day,time:p.hour+":"+p.minute};
+}
+const knownCheck=Number.isFinite(checkedAt);
+const checkedLabel=fmt(asof,showDate)+(knownCheck?" · "+localTime(checkedAt).time:"");
+$("#checked").textContent="Programme checked "+checkedLabel+" (Lausanne). Confirm changes on the cinema’s website.";
+$("#stamp").textContent="Checked "+checkedLabel;
+$("#staleText").textContent=knownCheck?"This programme was last checked over 48 hours ago.":"The last check time is unavailable.";
 $("#subscribe").onclick=()=>$("#subscription").showModal();
 if(location.protocol==="https:"||location.protocol==="http:"){
   const url=new URL("cinematheque.ics",location.href);
@@ -164,26 +183,37 @@ if(location.protocol==="https:"||location.protocol==="http:"){
     catch{$("#feed").focus();$("#feed").select();$("#copy").textContent="Press ⌘C"}
   };
 }
-$("#range").textContent=fmt(asof,showDate)+" – "+fmt(shows.at(-1).date,showDate);
-$("#month").textContent=fmt(asof,{month:"short"});
-$("#num").textContent=asof.slice(-2);
-let month="",active=shows.find(s=>s.hasEvent&&s.tickets)||shows[0];
+let month="",active=null,manual=false,today="",clock="",shows=[];
 const normalize=str=>str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/’/g,"'");
 const monthButtons=[];
-for(const key of ["",...new Set(shows.map(s=>s.date.slice(0,7)))]){
-  const button=el($(".monthbar"),"button",key?fmt(key+"-01",{month:"short",year:"numeric"}):"All dates");
-  button.onclick=()=>{month=key;active=null;render()};
-  monthButtons.push([button,key]);
-}
 function tracks(s,field){
   return s.fields[field].replace(/ \(.*\)$/,"").split(", ");
 }
-for(const [field,group] of [["Subtitles","#subs"],["Audio","#audio"]]){
-  for(const value of [...new Set(shows.flatMap(s=>tracks(s,field)))].sort()){
-    if(value==="Original version"||value==="language unspecified")continue;
-    const label=field==="Audio"?"Audio · ":"Subs · ";
-    el($(group),"option",label+value).value=field+"|"+value;
+function updateDates(){
+  shows=programme.filter(s=>s.date>=today);
+  $("#range").textContent=shows.length?fmt(today,showDate)+" – "+fmt(shows.at(-1).date,showDate):fmt(today,showDate);
+  $("#month").textContent=fmt(today,{month:"short"});
+  $("#num").textContent=today.slice(-2);
+  const months=new Set(shows.map(s=>s.date.slice(0,7)));
+  if(!months.has(month))month="";
+  $(".monthbar").replaceChildren();
+  monthButtons.length=0;
+  for(const key of ["",...months]){
+    const button=el($(".monthbar"),"button",key?fmt(key+"-01",{month:"short",year:"numeric"}):"All dates");
+    button.onclick=()=>{month=key;manual=false;render()};
+    monthButtons.push([button,key]);
   }
+  const selected=filter.value;
+  for(const [field,group] of [["Subtitles","#subs"],["Audio","#audio"]]){
+    $(group).replaceChildren();
+    for(const value of [...new Set(shows.flatMap(s=>tracks(s,field)))].sort()){
+      if(value==="Original version"||value==="language unspecified")continue;
+      const label=field==="Audio"?"Audio · ":"Subs · ";
+      el($(group),"option",label+value).value=field+"|"+value;
+    }
+  }
+  filter.value=selected;
+  if(!filter.value)filter.value="";
 }
 function matches(s){
   if(!s.date.startsWith(month))return false;
@@ -195,7 +225,7 @@ function matches(s){
 }
 function inspect(s){
   detail.replaceChildren();detail.scrollTop=0;
-  if(!s){el(detail,"p","Try another search or filter.","empty");return}
+  if(!s){el(detail,"p",shows.length?"Choose a screening to see its details.":"No more screenings in this programme.","empty");return}
   const meta=el(detail,"div",null,"meta"),tag=el(meta,"div",null,"tag");
   el(tag,"span",null,"dot");el(tag,"span","Cinémathèque");
   if(s.hasEvent)el(tag,"span","Event","event-badge");
@@ -217,15 +247,22 @@ function inspect(s){
   link(actions,s.film,"Film information");
   const notes=el(detail,"details");el(notes,"summary","View exact calendar notes");el(notes,"pre",s.notes);
 }
+function nextShow(rows){
+  return rows.find(s=>s.date>today||s.start>=clock);
+}
 function render(){
   for(const [button,key] of monthButtons)button.setAttribute("aria-pressed",String(month===key));
   const rows=shows.filter(matches);
-  if(!rows.includes(active))active=rows[0];
+  if(!manual||!rows.includes(active)){
+    manual=false;
+    active=nextShow(rows);
+    main.classList.remove("opened");
+  }
   list.replaceChildren();list.scrollTop=0;
   const days=new Map();
   for(const s of rows){if(!days.has(s.date))days.set(s.date,[]);days.get(s.date).push(s)}
   $("#count").textContent=rows.length+" of "+shows.length+" sessions  ·  "+days.size+" "+(days.size===1?"day":"days");
-  if(!rows.length)el(list,"p","No matching screenings.","empty");
+  if(!rows.length)el(list,"p",shows.length?"No matching screenings.":"No upcoming dates listed.","empty");
   for(const [date,items] of days){
     const day=el(list,"div",fmt(date,dayFmt),"day");el(day,"span",String(items.length));
     for(const s of items){
@@ -241,7 +278,7 @@ function render(){
       el(row,"span",s.room,"cap");
       row.onclick=()=>{
         const old=list.querySelector('[aria-pressed="true"]');if(old)old.setAttribute("aria-pressed","false");
-        row.setAttribute("aria-pressed","true");active=s;inspect(s);
+        row.setAttribute("aria-pressed","true");manual=true;active=s;inspect(s);
         if(matchMedia("(max-width:760px)").matches){main.classList.add("opened");$("#back").focus()}
       };
     }
@@ -249,8 +286,20 @@ function render(){
   inspect(active);
 }
 $("#back").onclick=()=>{main.classList.remove("opened");list.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true})};
-filter.onchange=query.oninput=()=>{active=null;render()};
-render();
+filter.onchange=query.oninput=()=>{manual=false;render()};
+function tick(){
+  const now=Date.now(),local=localTime(now);
+  $("#stale").hidden=knownCheck&&now-checkedAt<=48*60*60*1000;
+  const newDay=local.date!==today;
+  today=local.date;
+  clock=local.time;
+  if(newDay)updateDates();
+  if(newDay||(!manual&&active!==nextShow(shows.filter(matches))))render();
+}
+tick();
+setInterval(tick,15000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)tick()});
+window.addEventListener("pageshow",tick);
 </script>
 </body>
 </html>

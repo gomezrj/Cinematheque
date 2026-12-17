@@ -6,7 +6,7 @@ from pathlib import Path
 
 from icalendar import Calendar, Event, Timezone
 
-from fetch import fetch
+from fetch import CACHE, fetch
 from programme import ZONE, event_data, programme
 
 OUT = Path("output")
@@ -94,7 +94,11 @@ def build(*, site=False):
                            ics.read_bytes() if ics.exists() else b"", snapshot=asof if site else None)
     template = Path("preview.html").read_text(encoding="utf-8")
     payload = json.dumps(records, ensure_ascii=False).replace("<", r"\u003c")
-    preview = template.replace("__ASOF__", asof.isoformat()).replace("__RECORDS__", payload)
+    # Rebuilding an old snapshot locally must not reset the freshness warning.
+    checked_at = datetime.fromtimestamp((CACHE / "list1.html").stat().st_mtime, timezone.utc)
+    preview = (template.replace("__ASOF__", asof.isoformat())
+               .replace("__CHECKED_AT__", checked_at.isoformat(timespec="seconds"))
+               .replace("__RECORDS__", payload))
     files = [(ics, result), (folder / ("index.html" if site else "Preview.html"), preview.encode())]
     if not site:
         files.append((OUT / "Sample.ics", make_sample(result, asof, shows)))
