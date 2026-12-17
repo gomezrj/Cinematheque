@@ -1,9 +1,16 @@
 name: Update calendar and website
+run-name: "Update programme (${{ github.event_name }})"
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish.yml"
   schedule:
-    - cron: "17 4 * * *" # Daily at 04:17 UTC
+    # Two independent daily attempts, away from the top of the hour (UTC).
+    - cron: "23 4 * * *"
+    - cron: "37 10 * * *"
 
 permissions: {}
 
@@ -13,7 +20,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref_name == github.event.repository.default_branch
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions:
@@ -28,7 +35,14 @@ jobs:
           python -m pip install -r requirements.txt
           python -m unittest -v
       - name: Refresh and validate the programme
-        run: python build.py --refresh --site
+        run: |
+          python build.py --refresh --site
+          test -s site/index.html
+          test -s site/cinematheque.ics
+          if grep -Eq '__CHECKED_AT__|__RECORDS__' site/index.html; then
+            echo "::error::Unfilled template fields. Check build.py and preview.html."
+            exit 1
+          fi
       - name: Save the calendar and website for the next update
         run: |
           git add -- site/index.html site/cinematheque.ics
