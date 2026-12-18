@@ -120,18 +120,17 @@ BEGIN:VEVENT
 SUMMARY:The End of Violence
 DTSTART;TZID=Europe/Zurich:20261218T143000
 DTEND;TZID=Europe/Zurich:20261218T163200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261218T163338Z
 UID:ticketack-24260@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Wim Wenders\nYear
- : 1997\nDuration: 122 min\nCycle: Rétrospective Wim Wenders (2e partie)\n
- Format: Digital cinema\n\nFilm information: https://live.cinematheque.ch/f
- ilms/am-ende-der-gewalt\n\nTickets: https://cinematheque.ticketack.com/scr
- eening/buy/24260
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Wim Wenders\nYear: 1997\nDuration: 122 min\nCycle: Rétrosp
+ ective Wim Wenders (2e partie)\nFormat: Digital cinema\n\nFilm information
+ : https://live.cinematheque.ch/films/am-ende-der-gewalt
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24260
+URL:https://live.cinematheque.ch/films/am-ende-der-gewalt
 X-CINEMATHEQUE-BROADCAST:148643
 END:VEVENT
 BEGIN:VEVENT
