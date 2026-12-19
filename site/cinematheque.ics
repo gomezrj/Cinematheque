@@ -197,17 +197,17 @@ BEGIN:VEVENT
 SUMMARY:Tender Comrade
 DTSTART;TZID=Europe/Zurich:20261219T143000
 DTEND;TZID=Europe/Zurich:20261219T161100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261219T153931Z
 UID:ticketack-24313@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Edward Dmytryk\nY
- ear: 1943\nDuration: 101 min\nCycle: Rétrospective Locarno\nFormat: Digit
- al cinema\n\nFilm information: https://live.cinematheque.ch/films/tender-c
- omrade\n\nTickets: https://cinematheque.ticketack.com/screening/buy/24313
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Edward Dmytryk\nYear: 1943\nDuration: 101 min\nCycle: Rétr
+ ospective Locarno\nFormat: Digital cinema\n\nFilm information: https://liv
+ e.cinematheque.ch/films/tender-comrade
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24313
+URL:https://live.cinematheque.ch/films/tender-comrade
 X-CINEMATHEQUE-BROADCAST:148648
 END:VEVENT
 BEGIN:VEVENT
