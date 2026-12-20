@@ -288,37 +288,35 @@ BEGIN:VEVENT
 SUMMARY:Love Actually
 DTSTART;TZID=Europe/Zurich:20261220T143000
 DTEND;TZID=Europe/Zurich:20261220T164400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261220T155307Z
 UID:ticketack-24569@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Richa
  rd Curtis\nYear: 2003\nDuration: 134 min\nCycles: Les films Travelling ave
  c la RTS (nov-déc) · "Love Actually" film de Noël au Capitole\nFormat: 
  35mm\n\nFilm information: https://live.cinematheque.ch/films/love-actually
- -version-francaise\n\nTickets: https://cinematheque.ticketack.com/screenin
- g/buy/24569
+ -version-francaise
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24569
+URL:https://live.cinematheque.ch/films/love-actually-version-francaise
 X-CINEMATHEQUE-BROADCAST:148653
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chariots of Fire
 DTSTART;TZID=Europe/Zurich:20261220T150000
 DTEND;TZID=Europe/Zurich:20261220T170300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261220T155307Z
 UID:ticketack-24367@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Hugh Hud
- son\nYear: 1981\nDuration: 123 min\nCycle: Les films Travelling avec la RT
- S (nov-déc)\nFormat: 35mm\n\nFilm information: https://live.cinematheque.
- ch/films/les-chariots-de-feu\n\nTickets: https://cinematheque.ticketack.co
- m/screening/buy/24367
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Hugh Hudson\nYear: 1981\nDuration: 123 min\nCycle:
+  Les films Travelling avec la RTS (nov-déc)\nFormat: 35mm\n\nFilm informa
+ tion: https://live.cinematheque.ch/films/les-chariots-de-feu
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24367
+URL:https://live.cinematheque.ch/films/les-chariots-de-feu
 X-CINEMATHEQUE-BROADCAST:148654
 END:VEVENT
 BEGIN:VEVENT
