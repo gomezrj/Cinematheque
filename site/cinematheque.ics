@@ -376,17 +376,17 @@ BEGIN:VEVENT
 SUMMARY:Bulworth
 DTSTART;TZID=Europe/Zurich:20261223T173000
 DTEND;TZID=Europe/Zurich:20261223T191800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24292@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Warren B
- eatty\nYear: 1998\nDuration: 108 min\nCycle: Rap! (1ère partie)\nFormat: 
- 35mm\n\nFilm information: https://live.cinematheque.ch/films/bulworth\n\nT
- ickets: https://cinematheque.ticketack.com/screening/buy/24292
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Warren Beatty\nYear: 1998\nDuration: 108 min\nCycl
+ e: Rap! (1ère partie)\nFormat: 35mm\n\nFilm information: https://live.cin
+ ematheque.ch/films/bulworth
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24292
+URL:https://live.cinematheque.ch/films/bulworth
 X-CINEMATHEQUE-BROADCAST:148658
 END:VEVENT
 BEGIN:VEVENT
@@ -768,9 +768,9 @@ BEGIN:VEVENT
 SUMMARY:La Vache et le Prisonnier
 DTSTART;TZID=Europe/Zurich:20270101T141500
 DTEND;TZID=Europe/Zurich:20270101T161400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24479@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Henri Verneuil
  \nYear: 1959\nDuration: 119 min\nCycle: Rétrospective Animaux\nFormat: Di
  gital cinema\n\nFilm information: https://live.cinematheque.ch/films/la-va
@@ -780,15 +780,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24479
-X-CINEMATHEQUE-BROADCAST:148366
+X-CINEMATHEQUE-BROADCAST:149344
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wallace et Gromit : Le Mystère du lapin-garou
 DTSTART;TZID=Europe/Zurich:20270101T150000
 DTEND;TZID=Europe/Zurich:20270101T162400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24513@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Nick 
  Park\nYear: 2005\nDuration: 84 min\nCycle: Rétrospective Animaux\nFormat:
   35mm\n\nFilm information: https://live.cinematheque.ch/films/wallace-et-g
@@ -798,15 +798,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24513
-X-CINEMATHEQUE-BROADCAST:148367
+X-CINEMATHEQUE-BROADCAST:149345
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gorillas in the Mist: The Story of Dian Fossey
 DTSTART;TZID=Europe/Zurich:20270101T171500
 DTEND;TZID=Europe/Zurich:20270101T192400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24494@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Michael 
  Apted\nYear: 1988\nDuration: 129 min\nCycle: Rétrospective Animaux\nForma
  t: 35mm\n\nFilm information: https://live.cinematheque.ch/films/gorilles-d
@@ -816,15 +816,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24494
-X-CINEMATHEQUE-BROADCAST:148368
+X-CINEMATHEQUE-BROADCAST:149346
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Haut et Fort
 DTSTART;TZID=Europe/Zurich:20270101T180000
 DTEND;TZID=Europe/Zurich:20270101T194100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24441@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Na
  bil Ayouch\nYear: 2021\nDuration: 101 min\nCycle: Rap! (2e partie)\nFormat
  : Digital cinema\n\nCheck audio. Ticketack lists the same language for aud
@@ -835,15 +835,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24441
-X-CINEMATHEQUE-BROADCAST:148369
+X-CINEMATHEQUE-BROADCAST:149347
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:He Got Game
 DTSTART;TZID=Europe/Zurich:20270101T203000
 DTEND;TZID=Europe/Zurich:20270101T224100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24412@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Spike Lee\nYear: 
  1998\nDuration: 131 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/he-got-game\n\nTick
@@ -852,15 +852,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24412
-X-CINEMATHEQUE-BROADCAST:148370
+X-CINEMATHEQUE-BROADCAST:149348
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Microcosmos
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T161500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24503@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Claude Nuridsany\,
   Marie Pérennou\nYear: 1996\nDuration: 75 min\nCycle: Rétrospective Anim
  aux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -870,15 +870,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24503
-X-CINEMATHEQUE-BROADCAST:148371
+X-CINEMATHEQUE-BROADCAST:149349
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The NeverEnding Story
 DTSTART;TZID=Europe/Zurich:20270102T170000
 DTEND;TZID=Europe/Zurich:20270102T183300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24568@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Wolfgang
   Petersen\nYear: 1984\nDuration: 93 min\nCycle: Les films Travelling avec 
  la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
@@ -888,15 +888,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24568
-X-CINEMATHEQUE-BROADCAST:148372
+X-CINEMATHEQUE-BROADCAST:149350
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ma 6-T va crack-er
 DTSTART;TZID=Europe/Zurich:20270102T173000
 DTEND;TZID=Europe/Zurich:20270102T191000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24409@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Jean-François
   Richet\nYear: 1997\nDuration: 100 min\nCycle: Rap! (2e partie)\nFormat: 3
  5mm\n\nFilm information: https://live.cinematheque.ch/films/ma-6-t-va-crac
@@ -905,15 +905,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24409
-X-CINEMATHEQUE-BROADCAST:148373
+X-CINEMATHEQUE-BROADCAST:149351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eo
 DTSTART;TZID=Europe/Zurich:20270102T200000
 DTEND;TZID=Europe/Zurich:20270102T212600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24529@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Polish\nSubtitles: French\nDirector: Jerzy Skolimowski
  \nYear: 2022\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Dig
  ital cinema\n\nFilm information: https://live.cinematheque.ch/films/eo\n\n
@@ -922,15 +922,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24529
-X-CINEMATHEQUE-BROADCAST:148374
+X-CINEMATHEQUE-BROADCAST:149352
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Step Up
 DTSTART;TZID=Europe/Zurich:20270102T204500
 DTEND;TZID=Europe/Zurich:20270102T222900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24426@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Anne Fle
  tcher\nYear: 2006\nDuration: 104 min\nCycle: Rap! (2e partie)\nFormat: 35m
  m\n\nFilm information: https://live.cinematheque.ch/films/sexy-dance\n\nTi
@@ -939,15 +939,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24426
-X-CINEMATHEQUE-BROADCAST:148375
+X-CINEMATHEQUE-BROADCAST:149353
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gosford Park
 DTSTART;TZID=Europe/Zurich:20270103T141500
 DTEND;TZID=Europe/Zurich:20270103T163100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24550@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Robert A
  ltman\nYear: 2001\nDuration: 136 min\nCycle: Les films Travelling avec la 
  RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -957,15 +957,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24550
-X-CINEMATHEQUE-BROADCAST:148376
+X-CINEMATHEQUE-BROADCAST:149354
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babe\, le cochon devenu berger
 DTSTART;TZID=Europe/Zurich:20270103T150000
 DTEND;TZID=Europe/Zurich:20270103T164100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24500@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Chris
   Noonan\nYear: 1995\nDuration: 92 min\nCycle: Rétrospective Animaux\nForm
  at: 35mm\n\nOpening short: Le petit manchot qui voulait une glace (9 min)
@@ -979,15 +979,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24500
-X-CINEMATHEQUE-BROADCAST:148377
+X-CINEMATHEQUE-BROADCAST:149355
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'histoire du chameau qui pleure
 DTSTART;TZID=Europe/Zurich:20270103T171500
 DTEND;TZID=Europe/Zurich:20270103T184600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24510@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\, German\nDirector: Byambasur
  en Davaa\, Luigi Falorni\nYear: 2002\nDuration: 91 min\nCycle: Rétrospect
  ive Animaux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.c
@@ -997,15 +997,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24510
-X-CINEMATHEQUE-BROADCAST:148379
+X-CINEMATHEQUE-BROADCAST:149357
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gimme the Loot
 DTSTART;TZID=Europe/Zurich:20270103T180000
 DTEND;TZID=Europe/Zurich:20270103T192100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24432@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Adam Leon\nYear: 
  2012\nDuration: 81 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/gimme-the-loot\n\nT
@@ -1014,15 +1014,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24432
-X-CINEMATHEQUE-BROADCAST:148380
+X-CINEMATHEQUE-BROADCAST:149358
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wallace & Gromit: The Curse of the Were-Rabbit
 DTSTART;TZID=Europe/Zurich:20270106T150000
 DTEND;TZID=Europe/Zurich:20270106T162400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24515@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Nick Par
  k\nYear: 2005\nDuration: 84 min\nCycle: Rétrospective Animaux\nFormat: 35
  mm\n\nFilm information: https://live.cinematheque.ch/films/wallace-gromit-
@@ -1032,15 +1032,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24515
-X-CINEMATHEQUE-BROADCAST:148381
+X-CINEMATHEQUE-BROADCAST:149359
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Snow White
 DTSTART;TZID=Europe/Zurich:20270106T174500
 DTEND;TZID=Europe/Zurich:20270106T194100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24419@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\, German\nDirector: Samir '\n
  Year: 2005\nDuration: 116 min\nCycle: Rap! (2e partie)\nFormat: 35mm\n\nFi
  lm information: https://live.cinematheque.ch/films/snow-white\n\nTickets: 
@@ -1049,15 +1049,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24419
-X-CINEMATHEQUE-BROADCAST:148382
+X-CINEMATHEQUE-BROADCAST:149360
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White Dog
 DTSTART;TZID=Europe/Zurich:20270106T203000
 DTEND;TZID=Europe/Zurich:20270106T222300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24491@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Samuel Fuller\nYe
  ar: 1982\nDuration: 90 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Le Sang des bêtes (23 min)\nDirector: Georges F
@@ -1069,15 +1069,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24491
-X-CINEMATHEQUE-BROADCAST:148383
+X-CINEMATHEQUE-BROADCAST:149361
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:C’è ancora domani
 DTSTART;TZID=Europe/Zurich:20270107T143000
 DTEND;TZID=Europe/Zurich:20270107T162800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24562@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Italian\nSubtitles: French\nDirector: Paola Cortellesi
  \nYear: 2023\nDuration: 118 min\nCycle: Cinémadeleine (janvier-février)
  \nFormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch
@@ -1087,15 +1087,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24562
-X-CINEMATHEQUE-BROADCAST:148385
+X-CINEMATHEQUE-BROADCAST:149363
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Koko\, le gorille qui parle
 DTSTART;TZID=Europe/Zurich:20270107T170000
 DTEND;TZID=Europe/Zurich:20270107T182000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24488@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Ba
  rbet Schroeder\nYear: 1978\nDuration: 80 min\nCycle: Rétrospective Animau
  x\nFormat: 35mm\n\nCheck audio. Ticketack lists the same language for audi
@@ -1106,15 +1106,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24488
-X-CINEMATHEQUE-BROADCAST:148386
+X-CINEMATHEQUE-BROADCAST:149364
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Juice
 DTSTART;TZID=Europe/Zurich:20270107T180000
 DTEND;TZID=Europe/Zurich:20270107T193500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24405@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Ernest R
  . Dickerson\nYear: 1992\nDuration: 95 min\nCycle: Rap! (2e partie)\nFormat
  : 35mm\n\nFilm information: https://live.cinematheque.ch/films/juice\n\nTi
@@ -1123,15 +1123,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24405
-X-CINEMATHEQUE-BROADCAST:148387
+X-CINEMATHEQUE-BROADCAST:149365
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comment c'est loin
 DTSTART;TZID=Europe/Zurich:20270107T203000
 DTEND;TZID=Europe/Zurich:20270107T220000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24435@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Christophe Off
  enstein\, Orelsan .\nYear: 2015\nDuration: 90 min\nCycle: Rap! (2e partie)
  \nFormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch
@@ -1141,15 +1141,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24435
-X-CINEMATHEQUE-BROADCAST:148388
+X-CINEMATHEQUE-BROADCAST:149366
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Au hasard\, Balthazar
 DTSTART;TZID=Europe/Zurich:20270108T143000
 DTEND;TZID=Europe/Zurich:20270108T161400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24485@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Robert Bresson\nYe
  ar: 1966\nDuration: 95 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Contadini del mare (9 min)\nDirector: Vittorio D
@@ -1162,15 +1162,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24485
-X-CINEMATHEQUE-BROADCAST:148389
+X-CINEMATHEQUE-BROADCAST:149367
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un jour un chat
 DTSTART;TZID=Europe/Zurich:20270108T163000
 DTEND;TZID=Europe/Zurich:20270108T181500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24482@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
  nch\nDirector: Vojtěch Jasný\nYear: 1963\nDuration: 105 min\nCycle: Rét
  rospective Animaux\nFormat: Digital cinema\n\nFilm information: https://li
@@ -1180,15 +1180,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24482
-X-CINEMATHEQUE-BROADCAST:148391
+X-CINEMATHEQUE-BROADCAST:149369
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eega\, la mouche vengeresse
 DTSTART;TZID=Europe/Zurich:20270108T173000
 DTEND;TZID=Europe/Zurich:20270108T194400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24523@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Hindi\nSubtitles: French\nDirector: S. S. Rajamouli\nYe
  ar: 2012\nDuration: 134 min\nCycle: Rétrospective Animaux\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/eega\n\nT
@@ -1197,15 +1197,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24523
-X-CINEMATHEQUE-BROADCAST:148392
+X-CINEMATHEQUE-BROADCAST:149370
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cow
 DTSTART;TZID=Europe/Zurich:20270108T200000
 DTEND;TZID=Europe/Zurich:20270108T213300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24526@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Andrea Arnold\nYe
  ar: 2021\nDuration: 93 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/cow\n\nTic
@@ -1214,15 +1214,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24526
-X-CINEMATHEQUE-BROADCAST:148393
+X-CINEMATHEQUE-BROADCAST:149371
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Get Rich or Die Tryin'
 DTSTART;TZID=Europe/Zurich:20270108T204500
 DTEND;TZID=Europe/Zurich:20270108T224100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24421@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jim Sheridan\nYea
  r: 2005\nDuration: 116 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/reussir-ou-mouri
@@ -1231,15 +1231,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24421
-X-CINEMATHEQUE-BROADCAST:148394
+X-CINEMATHEQUE-BROADCAST:149372
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bomb It
 DTSTART;TZID=Europe/Zurich:20270109T150000
 DTEND;TZID=Europe/Zurich:20270109T163300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24429@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jon Reiss\nYear: 
  2007\nDuration: 93 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/bomb-it\n\nTickets:
@@ -1248,15 +1248,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24429
-X-CINEMATHEQUE-BROADCAST:148395
+X-CINEMATHEQUE-BROADCAST:149373
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gosford Park
 DTSTART;TZID=Europe/Zurich:20270109T170000
 DTEND;TZID=Europe/Zurich:20270109T191600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24551@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Robert A
  ltman\nYear: 2001\nDuration: 136 min\nCycle: Les films Travelling avec la 
  RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -1266,15 +1266,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24551
-X-CINEMATHEQUE-BROADCAST:148396
+X-CINEMATHEQUE-BROADCAST:149374
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Microcosmos
 DTSTART;TZID=Europe/Zurich:20270109T180000
 DTEND;TZID=Europe/Zurich:20270109T191500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24504@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Claude Nuridsany\,
   Marie Pérennou\nYear: 1996\nDuration: 75 min\nCycle: Rétrospective Anim
  aux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -1284,15 +1284,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24504
-X-CINEMATHEQUE-BROADCAST:148397
+X-CINEMATHEQUE-BROADCAST:149375
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Gâteau du président
 DTSTART;TZID=Europe/Zurich:20270109T200000
 DTEND;TZID=Europe/Zurich:20270109T214600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24532@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Hasan Hadi\nYear:
   2025\nDuration: 106 min\nCycle: Rétrospective Animaux\nFormat: Digital c
  inema\n\nFilm information: https://live.cinematheque.ch/films/mamlaket-al-
@@ -1301,15 +1301,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24532
-X-CINEMATHEQUE-BROADCAST:148398
+X-CINEMATHEQUE-BROADCAST:149376
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:California Schemin’
 DTSTART;TZID=Europe/Zurich:20270109T204500
 DTEND;TZID=Europe/Zurich:20270109T223200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24444@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: James McAvoy\nYea
  r: 2025\nDuration: 107 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/california-schem
@@ -1318,15 +1318,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24444
-X-CINEMATHEQUE-BROADCAST:148399
+X-CINEMATHEQUE-BROADCAST:149377
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Trois Frères
 DTSTART;TZID=Europe/Zurich:20270110T143000
 DTEND;TZID=Europe/Zurich:20270110T161900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24552@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Didier Bourdon
  \, Bernard Campan\nYear: 1995\nDuration: 109 min\nCycle: Les films Travell
  ing avec la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheq
@@ -1336,15 +1336,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24552
-X-CINEMATHEQUE-BROADCAST:148400
+X-CINEMATHEQUE-BROADCAST:149378
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babe
 DTSTART;TZID=Europe/Zurich:20270110T150000
 DTEND;TZID=Europe/Zurich:20270110T164100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24502@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Chris No
  onan\nYear: 1995\nDuration: 92 min\nCycle: Rétrospective Animaux\nFormat:
   35mm\n\nOpening short: Le petit manchot qui voulait une glace (9 min)\nDi
@@ -1357,15 +1357,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24502
-X-CINEMATHEQUE-BROADCAST:148402
+X-CINEMATHEQUE-BROADCAST:149380
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yves
 DTSTART;TZID=Europe/Zurich:20270110T170000
 DTEND;TZID=Europe/Zurich:20270110T184600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24438@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Benoît Forgea
  rd\nYear: 2019\nDuration: 106 min\nCycle: Rap! (2e partie)\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/yves\n\nT
@@ -1374,15 +1374,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24438
-X-CINEMATHEQUE-BROADCAST:148403
+X-CINEMATHEQUE-BROADCAST:149381
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Breakin’
 DTSTART;TZID=Europe/Zurich:20270110T174500
 DTEND;TZID=Europe/Zurich:20270110T191100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24403@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Joel Sil
  berg\nYear: 1984\nDuration: 86 min\nCycle: Rap! (2e partie)\nFormat: 35mm
  \n\nFilm information: https://live.cinematheque.ch/films/break-street-84\n
@@ -1391,15 +1391,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24403
-X-CINEMATHEQUE-BROADCAST:148404
+X-CINEMATHEQUE-BROADCAST:149382
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UNIQUE
 DTSTART;TZID=Europe/Zurich:20270112T203000
 DTEND;TZID=Europe/Zurich:20270112T213500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24402@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French\nSubtitles: Not listed\nDirector: Luc G
  odonou Dossou\nYear: 2027\nDuration: 65 min\nCycle: Rap! (2e partie)\nForm
@@ -1409,15 +1409,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/unique
-X-CINEMATHEQUE-BROADCAST:148405
+X-CINEMATHEQUE-BROADCAST:149383
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eo
 DTSTART;TZID=Europe/Zurich:20270113T173000
 DTEND;TZID=Europe/Zurich:20270113T185600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24530@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Polish\nSubtitles: French\nDirector: Jerzy Skolimowski
  \nYear: 2022\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Dig
  ital cinema\n\nFilm information: https://live.cinematheque.ch/films/eo\n\n
@@ -1426,15 +1426,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24530
-X-CINEMATHEQUE-BROADCAST:148406
+X-CINEMATHEQUE-BROADCAST:149384
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White God
 DTSTART;TZID=Europe/Zurich:20270113T200000
 DTEND;TZID=Europe/Zurich:20270113T220100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24470@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: Hungarian\nSubtitles: French\nDirector: Korné
  l Mundruczó\nYear: 2014\nDuration: 121 min\nCycle: Rétrospective Animaux
@@ -1445,15 +1445,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/feher-isten
-X-CINEMATHEQUE-BROADCAST:148407
+X-CINEMATHEQUE-BROADCAST:149385
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Boot ist voll
 DTSTART;TZID=Europe/Zurich:20270114T183000
 DTEND;TZID=Europe/Zurich:20270114T201400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24564@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: German\nSubtitles: French\nDirector: Markus Im
  hoof\nYear: 1980\nDuration: 104 min\nCycle: Trésors des archives (janvier
@@ -1464,15 +1464,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/la-barque-est-pleine
-X-CINEMATHEQUE-BROADCAST:148408
+X-CINEMATHEQUE-BROADCAST:149386
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rize
 DTSTART;TZID=Europe/Zurich:20270114T203000
 DTEND;TZID=Europe/Zurich:20270114T215700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24424@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: David LaChapelle
  \nYear: 2005\nDuration: 87 min\nCycle: Rap! (2e partie)\nFormat: 35mm\n\nF
  ilm information: https://live.cinematheque.ch/films/rize\n\nTickets: https
@@ -1481,15 +1481,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24424
-X-CINEMATHEQUE-BROADCAST:148409
+X-CINEMATHEQUE-BROADCAST:149387
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Vache et le Prisonnier
 DTSTART;TZID=Europe/Zurich:20270115T150000
 DTEND;TZID=Europe/Zurich:20270115T165900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24480@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Henri Verneuil
  \nYear: 1959\nDuration: 119 min\nCycle: Rétrospective Animaux\nFormat: Di
  gital cinema\n\nFilm information: https://live.cinematheque.ch/films/la-va
@@ -1499,15 +1499,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24480
-X-CINEMATHEQUE-BROADCAST:148410
+X-CINEMATHEQUE-BROADCAST:149388
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Get Rich or Die Tryin'
 DTSTART;TZID=Europe/Zurich:20270115T183000
 DTEND;TZID=Europe/Zurich:20270115T202600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24422@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jim Sheridan\nYea
  r: 2005\nDuration: 116 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/reussir-ou-mouri
@@ -1516,15 +1516,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24422
-X-CINEMATHEQUE-BROADCAST:148411
+X-CINEMATHEQUE-BROADCAST:149389
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Odyssey
 DTSTART;TZID=Europe/Zurich:20270115T200000
 DTEND;TZID=Europe/Zurich:20270115T225200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24542@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\nDirector: Christop
  her Nolan\nYear: 2026\nDuration: 172 min\nCycle: "The Odyssey" 70mm\nForma
@@ -1534,15 +1534,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/l-odyssee
-X-CINEMATHEQUE-BROADCAST:148412
+X-CINEMATHEQUE-BROADCAST:149390
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gorillas in the Mist: The Story of Dian Fossey
 DTSTART;TZID=Europe/Zurich:20270116T143000
 DTEND;TZID=Europe/Zurich:20270116T163900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24495@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Michael 
  Apted\nYear: 1988\nDuration: 129 min\nCycle: Rétrospective Animaux\nForma
  t: 35mm\n\nFilm information: https://live.cinematheque.ch/films/gorilles-d
@@ -1552,15 +1552,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24495
-X-CINEMATHEQUE-BROADCAST:148413
+X-CINEMATHEQUE-BROADCAST:149391
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bomb It
 DTSTART;TZID=Europe/Zurich:20270116T170000
 DTEND;TZID=Europe/Zurich:20270116T183300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24430@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jon Reiss\nYear: 
  2007\nDuration: 93 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/bomb-it\n\nTickets:
@@ -1569,15 +1569,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24430
-X-CINEMATHEQUE-BROADCAST:148414
+X-CINEMATHEQUE-BROADCAST:149392
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Trois Frères
 DTSTART;TZID=Europe/Zurich:20270116T180000
 DTEND;TZID=Europe/Zurich:20270116T194900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24553@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Didier Bourdon
  \, Bernard Campan\nYear: 1995\nDuration: 109 min\nCycle: Les films Travell
  ing avec la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheq
@@ -1587,15 +1587,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24553
-X-CINEMATHEQUE-BROADCAST:148415
+X-CINEMATHEQUE-BROADCAST:149393
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:He Got Game
 DTSTART;TZID=Europe/Zurich:20270116T200000
 DTEND;TZID=Europe/Zurich:20270116T221100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24413@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Spike Lee\nYear: 
  1998\nDuration: 131 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/he-got-game\n\nTick
@@ -1604,15 +1604,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24413
-X-CINEMATHEQUE-BROADCAST:148416
+X-CINEMATHEQUE-BROADCAST:149394
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'histoire du chameau qui pleure
 DTSTART;TZID=Europe/Zurich:20270116T204500
 DTEND;TZID=Europe/Zurich:20270116T221600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24511@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\, German\nDirector: Byambasur
  en Davaa\, Luigi Falorni\nYear: 2002\nDuration: 91 min\nCycle: Rétrospect
  ive Animaux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.c
@@ -1622,15 +1622,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24511
-X-CINEMATHEQUE-BROADCAST:148417
+X-CINEMATHEQUE-BROADCAST:149395
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un jour un chat
 DTSTART;TZID=Europe/Zurich:20270117T140000
 DTEND;TZID=Europe/Zurich:20270117T154500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24483@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
  nch\nDirector: Vojtěch Jasný\nYear: 1963\nDuration: 105 min\nCycle: Rét
  rospective Animaux\nFormat: Digital cinema\n\nFilm information: https://li
@@ -1640,15 +1640,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24483
-X-CINEMATHEQUE-BROADCAST:148418
+X-CINEMATHEQUE-BROADCAST:149396
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marnie
 DTSTART;TZID=Europe/Zurich:20270117T150000
 DTEND;TZID=Europe/Zurich:20270117T171200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24554@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Alfred H
  itchcock\nYear: 1964\nDuration: 132 min\nCycle: Les films Travelling avec 
  la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
@@ -1658,15 +1658,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24554
-X-CINEMATHEQUE-BROADCAST:148419
+X-CINEMATHEQUE-BROADCAST:149397
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Odyssey
 DTSTART;TZID=Europe/Zurich:20270117T170000
 DTEND;TZID=Europe/Zurich:20270117T195200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24543@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\nDirector: Christop
  her Nolan\nYear: 2026\nDuration: 172 min\nCycle: "The Odyssey" 70mm\nForma
@@ -1676,15 +1676,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/l-odyssee
-X-CINEMATHEQUE-BROADCAST:148420
+X-CINEMATHEQUE-BROADCAST:149398
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cow
 DTSTART;TZID=Europe/Zurich:20270117T180000
 DTEND;TZID=Europe/Zurich:20270117T193300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24527@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Andrea Arnold\nYe
  ar: 2021\nDuration: 93 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/cow\n\nTic
@@ -1693,15 +1693,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24527
-X-CINEMATHEQUE-BROADCAST:148421
+X-CINEMATHEQUE-BROADCAST:149399
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gilles Marchand\, Homo Mediaticus
 DTSTART;TZID=Europe/Zurich:20270119T183000
 DTEND;TZID=Europe/Zurich:20270119T192900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24566@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French\nSubtitles: Not listed\nYear: 2026\nDur
  ation: 59 min\nCycle: Portraits Plans-Fixes (janvier-février)\nFormat: Di
@@ -1713,15 +1713,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/un-sociologue-au-coeur-des-revoluti
  ons-mediatiques-et-numeriques
-X-CINEMATHEQUE-BROADCAST:148422
+X-CINEMATHEQUE-BROADCAST:149400
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Persepolis
 DTSTART;TZID=Europe/Zurich:20270120T180000
 DTEND;TZID=Europe/Zurich:20270120T193600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24561@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Marjane Satrap
  i\, Vincent Paronnaud\nYear: 2007\nDuration: 96 min\nCycle: Ciné-blabla (
  janvier-février)\nFormat: 35mm\n\nFilm information: https://live.cinemath
@@ -1731,15 +1731,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24561
-X-CINEMATHEQUE-BROADCAST:148423
+X-CINEMATHEQUE-BROADCAST:149401
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yves
 DTSTART;TZID=Europe/Zurich:20270120T203000
 DTEND;TZID=Europe/Zurich:20270120T221600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24439@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Benoît Forgea
  rd\nYear: 2019\nDuration: 106 min\nCycle: Rap! (2e partie)\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/yves\n\nT
@@ -1748,15 +1748,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24439
-X-CINEMATHEQUE-BROADCAST:148424
+X-CINEMATHEQUE-BROADCAST:149402
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White Dog
 DTSTART;TZID=Europe/Zurich:20270121T180000
 DTEND;TZID=Europe/Zurich:20270121T195300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24492@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Samuel Fuller\nYe
  ar: 1982\nDuration: 90 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Le Sang des bêtes (23 min)\nDirector: Georges F
@@ -1768,15 +1768,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24492
-X-CINEMATHEQUE-BROADCAST:148425
+X-CINEMATHEQUE-BROADCAST:149403
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:California Schemin’
 DTSTART;TZID=Europe/Zurich:20270121T203000
 DTEND;TZID=Europe/Zurich:20270121T221700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24445@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: James McAvoy\nYea
  r: 2025\nDuration: 107 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/california-schem
@@ -1785,15 +1785,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache (places numérotées)\nA
  venue du Théâtre 6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24445
-X-CINEMATHEQUE-BROADCAST:148427
+X-CINEMATHEQUE-BROADCAST:149405
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Snow White
 DTSTART;TZID=Europe/Zurich:20270122T150000
 DTEND;TZID=Europe/Zurich:20270122T165600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24420@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\, German\nDirector: Samir '\n
  Year: 2005\nDuration: 116 min\nCycle: Rap! (2e partie)\nFormat: 35mm\n\nFi
  lm information: https://live.cinematheque.ch/films/snow-white\n\nTickets: 
@@ -1802,15 +1802,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24420
-X-CINEMATHEQUE-BROADCAST:148428
+X-CINEMATHEQUE-BROADCAST:149406
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Menace II Society
 DTSTART;TZID=Europe/Zurich:20270122T180000
 DTEND;TZID=Europe/Zurich:20270122T193700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24407@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: Dutch\, French\nDirector: Albert Hu
  ghes\, Allen Hughes\nYear: 1993\nDuration: 97 min\nCycle: Rap! (2e partie)
  \nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/men
@@ -1820,15 +1820,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24407
-X-CINEMATHEQUE-BROADCAST:148429
+X-CINEMATHEQUE-BROADCAST:149407
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Koko\, le gorille qui parle
 DTSTART;TZID=Europe/Zurich:20270122T200000
 DTEND;TZID=Europe/Zurich:20270122T212000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24489@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Ba
  rbet Schroeder\nYear: 1978\nDuration: 80 min\nCycle: Rétrospective Animau
  x\nFormat: 35mm\n\nCheck audio. Ticketack lists the same language for audi
@@ -1839,15 +1839,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24489
-X-CINEMATHEQUE-BROADCAST:148430
+X-CINEMATHEQUE-BROADCAST:149408
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Black Sheep
 DTSTART;TZID=Europe/Zurich:20270122T204500
 DTEND;TZID=Europe/Zurich:20270122T221100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24517@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jonathan King\nYe
  ar: 2006\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/black-shee
@@ -1856,15 +1856,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24517
-X-CINEMATHEQUE-BROADCAST:148431
+X-CINEMATHEQUE-BROADCAST:149409
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Haut et Fort
 DTSTART;TZID=Europe/Zurich:20270123T150000
 DTEND;TZID=Europe/Zurich:20270123T164100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24442@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Na
  bil Ayouch\nYear: 2021\nDuration: 101 min\nCycle: Rap! (2e partie)\nFormat
  : Digital cinema\n\nCheck audio. Ticketack lists the same language for aud
@@ -1875,15 +1875,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24442
-X-CINEMATHEQUE-BROADCAST:148432
+X-CINEMATHEQUE-BROADCAST:149410
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marnie
 DTSTART;TZID=Europe/Zurich:20270123T160000
 DTEND;TZID=Europe/Zurich:20270123T181200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24555@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Alfred H
  itchcock\nYear: 1964\nDuration: 132 min\nCycle: Les films Travelling avec 
  la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
@@ -1893,15 +1893,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24555
-X-CINEMATHEQUE-BROADCAST:148433
+X-CINEMATHEQUE-BROADCAST:149411
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Gâteau du président
 DTSTART;TZID=Europe/Zurich:20270123T180000
 DTEND;TZID=Europe/Zurich:20270123T194600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24533@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Hasan Hadi\nYear:
   2025\nDuration: 106 min\nCycle: Rétrospective Animaux\nFormat: Digital c
  inema\n\nFilm information: https://live.cinematheque.ch/films/mamlaket-al-
@@ -1910,15 +1910,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24533
-X-CINEMATHEQUE-BROADCAST:148434
+X-CINEMATHEQUE-BROADCAST:149412
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Virages
 DTSTART;TZID=Europe/Zurich:20270123T203000
 DTEND;TZID=Europe/Zurich:20270123T215900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24535@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French\nSubtitles: Not listed\nDirector: Céli
  ne Carridroit et Aline Suter\nYear: 2026\nDuration: 89 min\nCycle: Avant-p
@@ -1929,15 +1929,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/summer-drift
-X-CINEMATHEQUE-BROADCAST:148435
+X-CINEMATHEQUE-BROADCAST:149413
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghost Dog: The Way of the Samurai
 DTSTART;TZID=Europe/Zurich:20270124T143000
 DTEND;TZID=Europe/Zurich:20270124T162600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24415@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Jim Jarm
  usch\nYear: 1999\nDuration: 116 min\nCycles: Rap! (2e partie) · Les films
   Travelling avec la RTS\nFormat: 35mm\n\nFilm information: https://live.ci
@@ -1947,15 +1947,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24415
-X-CINEMATHEQUE-BROADCAST:148436
+X-CINEMATHEQUE-BROADCAST:149414
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babe\, le cochon devenu berger
 DTSTART;TZID=Europe/Zurich:20270124T150000
 DTEND;TZID=Europe/Zurich:20270124T164100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24501@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Chris
   Noonan\nYear: 1995\nDuration: 92 min\nCycle: Rétrospective Animaux\nForm
  at: 35mm\n\nOpening short: Le petit manchot qui voulait une glace (9 min)
@@ -1969,15 +1969,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24501
-X-CINEMATHEQUE-BROADCAST:148437
+X-CINEMATHEQUE-BROADCAST:149415
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Au hasard\, Balthazar
 DTSTART;TZID=Europe/Zurich:20270124T171500
 DTEND;TZID=Europe/Zurich:20270124T185900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24486@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Robert Bresson\nYe
  ar: 1966\nDuration: 95 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Contadini del mare (9 min)\nDirector: Vittorio D
@@ -1990,15 +1990,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24486
-X-CINEMATHEQUE-BROADCAST:148439
+X-CINEMATHEQUE-BROADCAST:149417
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rize
 DTSTART;TZID=Europe/Zurich:20270124T180000
 DTEND;TZID=Europe/Zurich:20270124T192700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24425@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: David LaChapelle
  \nYear: 2005\nDuration: 87 min\nCycle: Rap! (2e partie)\nFormat: 35mm\n\nF
  ilm information: https://live.cinematheque.ch/films/rize\n\nTickets: https
@@ -2007,15 +2007,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24425
-X-CINEMATHEQUE-BROADCAST:148441
+X-CINEMATHEQUE-BROADCAST:149419
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ach\, diese Lücke\, diese entsetzliche Lücke
 DTSTART;TZID=Europe/Zurich:20270126T200000
 DTEND;TZID=Europe/Zurich:20270126T221700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24547@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: German\nSubtitles: French\nDirector: Simon Ver
  hoeven\nYear: 2026\nDuration: 137 min\nCycle: FILMFEST Lausanne – Journ
@@ -2027,15 +2027,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/ach-diese-lucke-diese-entsetzliche-
  lucke
-X-CINEMATHEQUE-BROADCAST:148442
+X-CINEMATHEQUE-BROADCAST:149420
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White God
 DTSTART;TZID=Europe/Zurich:20270127T174500
 DTEND;TZID=Europe/Zurich:20270127T194600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24471@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Hungarian\nSubtitles: French\nDirector: Kornél Mundruc
  zó\nYear: 2014\nDuration: 121 min\nCycle: Rétrospective Animaux\nFormat:
   Digital cinema\n\nFilm information: https://live.cinematheque.ch/films/fe
@@ -2045,15 +2045,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24471
-X-CINEMATHEQUE-BROADCAST:148443
+X-CINEMATHEQUE-BROADCAST:149421
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Get Rich or Die Tryin'
 DTSTART;TZID=Europe/Zurich:20270127T203000
 DTEND;TZID=Europe/Zurich:20270127T222600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24423@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jim Sheridan\nYea
  r: 2005\nDuration: 116 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/reussir-ou-mouri
@@ -2062,15 +2062,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24423
-X-CINEMATHEQUE-BROADCAST:148444
+X-CINEMATHEQUE-BROADCAST:149422
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soleil rouge
 DTSTART;TZID=Europe/Zurich:20270128T180000
 DTEND;TZID=Europe/Zurich:20270128T195200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24448@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French (per Ticketack)\nSubtitles: French\nDir
  ector: Terence Young\nYear: 1971\nDuration: 112 min\nCycle: Rétrospective
@@ -2082,15 +2082,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/soleil-rouge
-X-CINEMATHEQUE-BROADCAST:148445
+X-CINEMATHEQUE-BROADCAST:149423
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Menace II Society
 DTSTART;TZID=Europe/Zurich:20270128T203000
 DTEND;TZID=Europe/Zurich:20270128T220700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24408@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: Dutch\, French\nDirector: Albert Hu
  ghes\, Allen Hughes\nYear: 1993\nDuration: 97 min\nCycle: Rap! (2e partie)
  \nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/men
@@ -2100,15 +2100,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24408
-X-CINEMATHEQUE-BROADCAST:148446
+X-CINEMATHEQUE-BROADCAST:149424
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Klassezämekunft
 DTSTART;TZID=Europe/Zurich:20270129T150000
 DTEND;TZID=Europe/Zurich:20270129T162500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24468@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\nDirector: Walter Deuber\, Pe
  ter Stierlin\nYear: 1988\nDuration: 85 min\nCycle: Rétrospective Ursula A
  ndress\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
@@ -2118,15 +2118,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24468
-X-CINEMATHEQUE-BROADCAST:148447
+X-CINEMATHEQUE-BROADCAST:149425
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ma 6-T va crack-er
 DTSTART;TZID=Europe/Zurich:20270129T180000
 DTEND;TZID=Europe/Zurich:20270129T194000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24410@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Jean-François
   Richet\nYear: 1997\nDuration: 100 min\nCycle: Rap! (2e partie)\nFormat: 3
  5mm\n\nFilm information: https://live.cinematheque.ch/films/ma-6-t-va-crac
@@ -2135,15 +2135,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24410
-X-CINEMATHEQUE-BROADCAST:148448
+X-CINEMATHEQUE-BROADCAST:149426
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Alligator
 DTSTART;TZID=Europe/Zurich:20270129T203000
 DTEND;TZID=Europe/Zurich:20270129T220200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24537@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: German\nSubtitles: French\nDirector: Basil Da 
  Cunha\nYear: 2026\nDuration: 92 min\nCycle: Avant-première "L'Alligator"
@@ -2154,15 +2154,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/o-jacare
-X-CINEMATHEQUE-BROADCAST:148449
+X-CINEMATHEQUE-BROADCAST:149427
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eo
 DTSTART;TZID=Europe/Zurich:20270130T150000
 DTEND;TZID=Europe/Zurich:20270130T162600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24531@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Polish\nSubtitles: French\nDirector: Jerzy Skolimowski
  \nYear: 2022\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Dig
  ital cinema\n\nFilm information: https://live.cinematheque.ch/films/eo\n\n
@@ -2171,15 +2171,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24531
-X-CINEMATHEQUE-BROADCAST:148450
+X-CINEMATHEQUE-BROADCAST:149428
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La decima vittima
 DTSTART;TZID=Europe/Zurich:20270130T173000
 DTEND;TZID=Europe/Zurich:20270130T190300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24454@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: El
  io Petri\nYear: 1965\nDuration: 93 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: Digital cinema\n\nCheck audio. Ticketack lists the same langua
@@ -2190,15 +2190,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24454
-X-CINEMATHEQUE-BROADCAST:148451
+X-CINEMATHEQUE-BROADCAST:149429
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Breakin’
 DTSTART;TZID=Europe/Zurich:20270130T180000
 DTEND;TZID=Europe/Zurich:20270130T192600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24404@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Joel Sil
  berg\nYear: 1984\nDuration: 86 min\nCycle: Rap! (2e partie)\nFormat: 35mm
  \n\nFilm information: https://live.cinematheque.ch/films/break-street-84\n
@@ -2207,15 +2207,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24404
-X-CINEMATHEQUE-BROADCAST:148452
+X-CINEMATHEQUE-BROADCAST:149430
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghost Dog: The Way of the Samurai
 DTSTART;TZID=Europe/Zurich:20270130T200000
 DTEND;TZID=Europe/Zurich:20270130T215600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24416@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Jim Jarm
  usch\nYear: 1999\nDuration: 116 min\nCycles: Rap! (2e partie) · Les films
   Travelling avec la RTS\nFormat: 35mm\n\nFilm information: https://live.ci
@@ -2225,15 +2225,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24416
-X-CINEMATHEQUE-BROADCAST:148453
+X-CINEMATHEQUE-BROADCAST:149431
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Black Sheep
 DTSTART;TZID=Europe/Zurich:20270130T204500
 DTEND;TZID=Europe/Zurich:20270130T221100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24518@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jonathan King\nYe
  ar: 2006\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/black-shee
@@ -2242,15 +2242,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24518
-X-CINEMATHEQUE-BROADCAST:148454
+X-CINEMATHEQUE-BROADCAST:149432
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What's New Pussycat?
 DTSTART;TZID=Europe/Zurich:20270131T141500
 DTEND;TZID=Europe/Zurich:20270131T160200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24456@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Clive Donner\nYea
  r: 1965\nDuration: 107 min\nCycle: Rétrospective Ursula Andress\nFormat: 
  35mm\n\nFilm information: https://live.cinematheque.ch/films/quoi-de-neuf-
@@ -2260,15 +2260,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24456
-X-CINEMATHEQUE-BROADCAST:148455
+X-CINEMATHEQUE-BROADCAST:149433
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Roi lion
 DTSTART;TZID=Europe/Zurich:20270131T150000
 DTEND;TZID=Europe/Zurich:20270131T162800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24498@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Roger
   Allers\, Rob Minkoff\nYear: 1994\nDuration: 88 min\nCycles: Rétrospectiv
  e Animaux · Les films Travelling avec la RTS · Ciné-familles (janvier-f
@@ -2279,15 +2279,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24498
-X-CINEMATHEQUE-BROADCAST:148456
+X-CINEMATHEQUE-BROADCAST:149434
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Step Up
 DTSTART;TZID=Europe/Zurich:20270131T170000
 DTEND;TZID=Europe/Zurich:20270131T184400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24427@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Anne Fle
  tcher\nYear: 2006\nDuration: 104 min\nCycle: Rap! (2e partie)\nFormat: 35m
  m\n\nFilm information: https://live.cinematheque.ch/films/sexy-dance\n\nTi
@@ -2296,15 +2296,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24427
-X-CINEMATHEQUE-BROADCAST:148457
+X-CINEMATHEQUE-BROADCAST:149435
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Gâteau du président
 DTSTART;TZID=Europe/Zurich:20270131T174500
 DTEND;TZID=Europe/Zurich:20270131T193100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24534@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Hasan Hadi\nYear:
   2025\nDuration: 106 min\nCycle: Rétrospective Animaux\nFormat: Digital c
  inema\n\nFilm information: https://live.cinematheque.ch/films/mamlaket-al-
@@ -2313,15 +2313,34 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24534
-X-CINEMATHEQUE-BROADCAST:148458
+X-CINEMATHEQUE-BROADCAST:149436
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unforgiven
+DTSTART;TZID=Europe/Zurich:20270131T201500
+DTEND;TZID=Europe/Zurich:20270131T222600
+DTSTAMP:20261223T173658Z
+UID:ticketack-24575@cinematheque-lausanne.local
+SEQUENCE:0
+CATEGORIES:Event
+DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\nDirector: Clint Ea
+ stwood\nYear: 1992\nDuration: 131 min\nCycle: Hommage à Clint Eastwood\nF
+ ormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch/fi
+ lms/impitoyable\n\nTickets: https://cinematheque.ticketack.com/screening/b
+ uy/24575
+LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
+  1005 Lausanne\, Switzerland
+TRANSP:TRANSPARENT
+URL:https://live.cinematheque.ch/films/impitoyable
+X-CINEMATHEQUE-BROADCAST:149437
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gimme the Loot
 DTSTART;TZID=Europe/Zurich:20270203T183000
 DTEND;TZID=Europe/Zurich:20270203T195100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24433@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Adam Leon\nYear: 
  2012\nDuration: 81 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/gimme-the-loot\n\nT
@@ -2330,15 +2349,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24433
-X-CINEMATHEQUE-BROADCAST:148459
+X-CINEMATHEQUE-BROADCAST:149438
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Imitation of Life
 DTSTART;TZID=Europe/Zurich:20270203T200000
 DTEND;TZID=Europe/Zurich:20270203T220500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24539@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\nDirector: Douglas 
  Sirk\nYear: 1959\nDuration: 125 min\nCycle: Locarno 80\nFormat: Digital ci
@@ -2348,15 +2367,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/mirage-de-la-vie
-X-CINEMATHEQUE-BROADCAST:148460
+X-CINEMATHEQUE-BROADCAST:149439
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'histoire du chameau qui pleure
 DTSTART;TZID=Europe/Zurich:20270204T183000
 DTEND;TZID=Europe/Zurich:20270204T200100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24512@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\, German\nDirector: Byambasur
  en Davaa\, Luigi Falorni\nYear: 2002\nDuration: 91 min\nCycle: Rétrospect
  ive Animaux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.c
@@ -2366,15 +2385,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24512
-X-CINEMATHEQUE-BROADCAST:148461
+X-CINEMATHEQUE-BROADCAST:149440
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Retour d'Afrique
 DTSTART;TZID=Europe/Zurich:20270204T203000
 DTEND;TZID=Europe/Zurich:20270204T221700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24541@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: German (per Ticketack)\nSubtitles: German\nDir
  ector: Alain Tanner\nYear: 1973\nDuration: 107 min\nCycle: Alain Tanner : 
@@ -2387,15 +2406,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/le-retour-d-afrique
-X-CINEMATHEQUE-BROADCAST:148462
+X-CINEMATHEQUE-BROADCAST:149441
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Blue Max
 DTSTART;TZID=Europe/Zurich:20270205T150000
 DTEND;TZID=Europe/Zurich:20270205T173500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24458@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: John Gui
  llermin\nYear: 1966\nDuration: 155 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l
@@ -2405,15 +2424,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24458
-X-CINEMATHEQUE-BROADCAST:148463
+X-CINEMATHEQUE-BROADCAST:149442
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bomb It
 DTSTART;TZID=Europe/Zurich:20270205T183000
 DTEND;TZID=Europe/Zurich:20270205T200300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24431@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jon Reiss\nYear: 
  2007\nDuration: 93 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/bomb-it\n\nTickets:
@@ -2422,15 +2441,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24431
-X-CINEMATHEQUE-BROADCAST:148464
+X-CINEMATHEQUE-BROADCAST:149443
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Koko\, le gorille qui parle
 DTSTART;TZID=Europe/Zurich:20270205T200000
 DTEND;TZID=Europe/Zurich:20270205T212000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24490@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Ba
  rbet Schroeder\nYear: 1978\nDuration: 80 min\nCycle: Rétrospective Animau
  x\nFormat: 35mm\n\nCheck audio. Ticketack lists the same language for audi
@@ -2441,15 +2460,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24490
-X-CINEMATHEQUE-BROADCAST:148465
+X-CINEMATHEQUE-BROADCAST:149444
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eega\, la mouche vengeresse
 DTSTART;TZID=Europe/Zurich:20270205T204500
 DTEND;TZID=Europe/Zurich:20270205T225900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24524@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Hindi\nSubtitles: French\nDirector: S. S. Rajamouli\nYe
  ar: 2012\nDuration: 134 min\nCycle: Rétrospective Animaux\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/eega\n\nT
@@ -2458,15 +2477,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24524
-X-CINEMATHEQUE-BROADCAST:148466
+X-CINEMATHEQUE-BROADCAST:149445
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Prix de Lausanne
 DTSTART;TZID=Europe/Zurich:20270206T143000
 DTEND;TZID=Europe/Zurich:20270206T183000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:broadcast-148302@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French\nSubtitles: Not listed\nYear: 2027\nDur
  ation: 240 min\nCycle: Prix de Lausanne\nFormat: Digital cinema\n\nFilm in
@@ -2475,15 +2494,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/prix-de-lausanne
-X-CINEMATHEQUE-BROADCAST:148467
+X-CINEMATHEQUE-BROADCAST:149446
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Juice
 DTSTART;TZID=Europe/Zurich:20270206T173000
 DTEND;TZID=Europe/Zurich:20270206T190500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24406@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Ernest R
  . Dickerson\nYear: 1992\nDuration: 95 min\nCycle: Rap! (2e partie)\nFormat
  : 35mm\n\nFilm information: https://live.cinematheque.ch/films/juice\n\nTi
@@ -2492,15 +2511,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24406
-X-CINEMATHEQUE-BROADCAST:148468
+X-CINEMATHEQUE-BROADCAST:149447
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Lion King
 DTSTART;TZID=Europe/Zurich:20270206T200000
 DTEND;TZID=Europe/Zurich:20270206T212800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24497@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Roger Al
  lers\, Rob Minkoff\nYear: 1994\nDuration: 88 min\nCycles: Rétrospective A
  nimaux · Les films Travelling avec la RTS · Ciné-familles (janvier-fév
@@ -2511,15 +2530,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24497
-X-CINEMATHEQUE-BROADCAST:148469
+X-CINEMATHEQUE-BROADCAST:149448
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comment c'est loin
 DTSTART;TZID=Europe/Zurich:20270206T204500
 DTEND;TZID=Europe/Zurich:20270206T221500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24436@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Christophe Off
  enstein\, Orelsan .\nYear: 2015\nDuration: 90 min\nCycle: Rap! (2e partie)
  \nFormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch
@@ -2529,15 +2548,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24436
-X-CINEMATHEQUE-BROADCAST:148470
+X-CINEMATHEQUE-BROADCAST:149449
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Clash of the Titans
 DTSTART;TZID=Europe/Zurich:20270207T141500
 DTEND;TZID=Europe/Zurich:20270207T161300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24466@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Desmond 
  Davis\nYear: 1980\nDuration: 118 min\nCycles: Rétrospective Ursula Andres
  s · Les films Travelling avec la RTS\nFormat: 35mm\n\nFilm information: h
@@ -2547,15 +2566,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24466
-X-CINEMATHEQUE-BROADCAST:148471
+X-CINEMATHEQUE-BROADCAST:149450
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Enfants loups\, Ame et Yuki
 DTSTART;TZID=Europe/Zurich:20270207T150000
 DTEND;TZID=Europe/Zurich:20270207T163700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24520@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Mamor
  u Hosoda\nYear: 2012\nDuration: 97 min\nCycles: Rétrospective Animaux · 
  Ciné-familles (janvier-février)\nFormat: Digital cinema\n\nFilm informat
@@ -2566,15 +2585,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24520
-X-CINEMATHEQUE-BROADCAST:148472
+X-CINEMATHEQUE-BROADCAST:149451
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What's New Pussycat?
 DTSTART;TZID=Europe/Zurich:20270207T170000
 DTEND;TZID=Europe/Zurich:20270207T184700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24457@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Clive Donner\nYea
  r: 1965\nDuration: 107 min\nCycle: Rétrospective Ursula Andress\nFormat: 
  35mm\n\nFilm information: https://live.cinematheque.ch/films/quoi-de-neuf-
@@ -2584,15 +2603,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24457
-X-CINEMATHEQUE-BROADCAST:148473
+X-CINEMATHEQUE-BROADCAST:149452
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Audition
 DTSTART;TZID=Europe/Zurich:20270207T180000
 DTEND;TZID=Europe/Zurich:20270207T195500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24546@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: Japanese\nSubtitles: French\, German\nDirector
  : Takashi Miike\nYear: 1999\nDuration: 115 min\nCycles: Takashi Miike au C
@@ -2603,15 +2622,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/odishon
-X-CINEMATHEQUE-BROADCAST:148474
+X-CINEMATHEQUE-BROADCAST:149453
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Vache et le Prisonnier
 DTSTART;TZID=Europe/Zurich:20270210T173000
 DTEND;TZID=Europe/Zurich:20270210T192900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24481@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Henri Verneuil
  \nYear: 1959\nDuration: 119 min\nCycle: Rétrospective Animaux\nFormat: Di
  gital cinema\n\nFilm information: https://live.cinematheque.ch/films/la-va
@@ -2621,15 +2640,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24481
-X-CINEMATHEQUE-BROADCAST:148475
+X-CINEMATHEQUE-BROADCAST:149454
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Haut et Fort
 DTSTART;TZID=Europe/Zurich:20270210T203000
 DTEND;TZID=Europe/Zurich:20270210T221100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24443@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Na
  bil Ayouch\nYear: 2021\nDuration: 101 min\nCycle: Rap! (2e partie)\nFormat
  : Digital cinema\n\nCheck audio. Ticketack lists the same language for aud
@@ -2640,15 +2659,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24443
-X-CINEMATHEQUE-BROADCAST:148476
+X-CINEMATHEQUE-BROADCAST:149455
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Salamandre
 DTSTART;TZID=Europe/Zurich:20270211T143000
 DTEND;TZID=Europe/Zurich:20270211T163400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24563@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Alain Tanner\n
  Year: 1971\nDuration: 124 min\nCycle: Cinémadeleine (janvier-février)\nF
  ormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch/fi
@@ -2658,15 +2677,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24563
-X-CINEMATHEQUE-BROADCAST:148477
+X-CINEMATHEQUE-BROADCAST:149456
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L’ultima chance
 DTSTART;TZID=Europe/Zurich:20270211T180000
 DTEND;TZID=Europe/Zurich:20270211T194200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24464@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Italian\nSubtitles: French\, German\nDirector: Maurizio
   Lucidi\nYear: 1973\nDuration: 102 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l
@@ -2676,15 +2695,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24464
-X-CINEMATHEQUE-BROADCAST:148478
+X-CINEMATHEQUE-BROADCAST:149457
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Au hasard\, Balthazar
 DTSTART;TZID=Europe/Zurich:20270211T203000
 DTEND;TZID=Europe/Zurich:20270211T221400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24487@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Robert Bresson\nYe
  ar: 1966\nDuration: 95 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Contadini del mare (9 min)\nDirector: Vittorio D
@@ -2697,15 +2716,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24487
-X-CINEMATHEQUE-BROADCAST:148479
+X-CINEMATHEQUE-BROADCAST:149458
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Perfect Friday
 DTSTART;TZID=Europe/Zurich:20270212T150000
 DTEND;TZID=Europe/Zurich:20270212T163300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24462@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Peter Ha
  ll\nYear: 1970\nDuration: 93 min\nCycle: Rétrospective Ursula Andress\nFo
  rmat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l-arnaq
@@ -2714,15 +2733,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24462
-X-CINEMATHEQUE-BROADCAST:148481
+X-CINEMATHEQUE-BROADCAST:149460
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ma 6-T va crack-er
 DTSTART;TZID=Europe/Zurich:20270212T173000
 DTEND;TZID=Europe/Zurich:20270212T191000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24411@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Jean-François
   Richet\nYear: 1997\nDuration: 100 min\nCycle: Rap! (2e partie)\nFormat: 3
  5mm\n\nFilm information: https://live.cinematheque.ch/films/ma-6-t-va-crac
@@ -2731,15 +2750,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24411
-X-CINEMATHEQUE-BROADCAST:148482
+X-CINEMATHEQUE-BROADCAST:149461
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dr. No
 DTSTART;TZID=Europe/Zurich:20270212T200000
 DTEND;TZID=Europe/Zurich:20270212T215000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24451@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Terence Young\nYe
  ar: 1962\nDuration: 110 min\nCycle: Rétrospective Ursula Andress\nFormat:
   Digital cinema\n\nFilm information: https://live.cinematheque.ch/films/ja
@@ -2749,15 +2768,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24451
-X-CINEMATHEQUE-BROADCAST:148483
+X-CINEMATHEQUE-BROADCAST:149462
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Black Sheep
 DTSTART;TZID=Europe/Zurich:20270212T204500
 DTEND;TZID=Europe/Zurich:20270212T221100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24519@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Jonathan King\nYe
  ar: 2006\nDuration: 86 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/black-shee
@@ -2766,15 +2785,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24519
-X-CINEMATHEQUE-BROADCAST:148484
+X-CINEMATHEQUE-BROADCAST:149463
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:He Got Game
 DTSTART;TZID=Europe/Zurich:20270213T140000
 DTEND;TZID=Europe/Zurich:20270213T161100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24414@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Spike Lee\nYear: 
  1998\nDuration: 131 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/he-got-game\n\nTick
@@ -2783,15 +2802,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24414
-X-CINEMATHEQUE-BROADCAST:148485
+X-CINEMATHEQUE-BROADCAST:149464
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Clash of the Titans
 DTSTART;TZID=Europe/Zurich:20270213T164500
 DTEND;TZID=Europe/Zurich:20270213T184300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24467@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Desmond 
  Davis\nYear: 1980\nDuration: 118 min\nCycles: Rétrospective Ursula Andres
  s · Les films Travelling avec la RTS\nFormat: 35mm\n\nFilm information: h
@@ -2801,15 +2820,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24467
-X-CINEMATHEQUE-BROADCAST:148486
+X-CINEMATHEQUE-BROADCAST:149465
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yves
 DTSTART;TZID=Europe/Zurich:20270213T173000
 DTEND;TZID=Europe/Zurich:20270213T191600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24440@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Benoît Forgea
  rd\nYear: 2019\nDuration: 106 min\nCycle: Rap! (2e partie)\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/yves\n\nT
@@ -2818,15 +2837,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24440
-X-CINEMATHEQUE-BROADCAST:148487
+X-CINEMATHEQUE-BROADCAST:149466
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Enfants loups\, Ame et Yuki
 DTSTART;TZID=Europe/Zurich:20270213T200000
 DTEND;TZID=Europe/Zurich:20270213T213700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24522@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Japanese\nSubtitles: French\nDirector: Mamoru Hosoda\nY
  ear: 2012\nDuration: 97 min\nCycles: Rétrospective Animaux · Ciné-famil
  les (janvier-février)\nFormat: Digital cinema\n\nFilm information: https:
@@ -2836,15 +2855,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24522
-X-CINEMATHEQUE-BROADCAST:148488
+X-CINEMATHEQUE-BROADCAST:149467
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White Dog
 DTSTART;TZID=Europe/Zurich:20270213T203000
 DTEND;TZID=Europe/Zurich:20270213T222300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24493@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Samuel Fuller\nYe
  ar: 1982\nDuration: 90 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nOpening short: Le Sang des bêtes (23 min)\nDirector: Georges F
@@ -2856,15 +2875,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24493
-X-CINEMATHEQUE-BROADCAST:148489
+X-CINEMATHEQUE-BROADCAST:149468
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pretty Woman
 DTSTART;TZID=Europe/Zurich:20270214T143000
 DTEND;TZID=Europe/Zurich:20270214T163000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24548@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\nDirector: Garry Ma
  rshall\nYear: 1990\nDuration: 120 min\nCycles: "Pretty Woman" film de la S
@@ -2875,15 +2894,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/pretty-woman
-X-CINEMATHEQUE-BROADCAST:148491
+X-CINEMATHEQUE-BROADCAST:149470
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wallace et Gromit : Le Mystère du lapin-garou
 DTSTART;TZID=Europe/Zurich:20270214T150000
 DTEND;TZID=Europe/Zurich:20270214T162400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24514@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Nick 
  Park\nYear: 2005\nDuration: 84 min\nCycle: Rétrospective Animaux\nFormat:
   35mm\n\nFilm information: https://live.cinematheque.ch/films/wallace-et-g
@@ -2893,15 +2912,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24514
-X-CINEMATHEQUE-BROADCAST:148492
+X-CINEMATHEQUE-BROADCAST:149471
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Southern Star
 DTSTART;TZID=Europe/Zurich:20270214T173000
 DTEND;TZID=Europe/Zurich:20270214T191500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24460@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: French\, German\nDirector: Sidney Ha
  yers\nYear: 1969\nDuration: 105 min\nCycle: Rétrospective Ursula Andress
  \nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l-e
@@ -2911,15 +2930,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24460
-X-CINEMATHEQUE-BROADCAST:148493
+X-CINEMATHEQUE-BROADCAST:149472
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghost Dog: The Way of the Samurai
 DTSTART;TZID=Europe/Zurich:20270214T180000
 DTEND;TZID=Europe/Zurich:20270214T195600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24417@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Jim Jarm
  usch\nYear: 1999\nDuration: 116 min\nCycles: Rap! (2e partie) · Les films
   Travelling avec la RTS\nFormat: 35mm\n\nFilm information: https://live.ci
@@ -2929,15 +2948,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24417
-X-CINEMATHEQUE-BROADCAST:148494
+X-CINEMATHEQUE-BROADCAST:149473
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gorillas in the Mist: The Story of Dian Fossey
 DTSTART;TZID=Europe/Zurich:20270217T173000
 DTEND;TZID=Europe/Zurich:20270217T193900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24496@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Michael 
  Apted\nYear: 1988\nDuration: 129 min\nCycle: Rétrospective Animaux\nForma
  t: 35mm\n\nFilm information: https://live.cinematheque.ch/films/gorilles-d
@@ -2947,15 +2966,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24496
-X-CINEMATHEQUE-BROADCAST:148495
+X-CINEMATHEQUE-BROADCAST:149474
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comment c'est loin
 DTSTART;TZID=Europe/Zurich:20270217T203000
 DTEND;TZID=Europe/Zurich:20270217T220000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24437@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Christophe Off
  enstein\, Orelsan .\nYear: 2015\nDuration: 90 min\nCycle: Rap! (2e partie)
  \nFormat: Digital cinema\n\nFilm information: https://live.cinematheque.ch
@@ -2965,15 +2984,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24437
-X-CINEMATHEQUE-BROADCAST:148496
+X-CINEMATHEQUE-BROADCAST:149475
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Pèlé
 DTSTART;TZID=Europe/Zurich:20270218T183000
 DTEND;TZID=Europe/Zurich:20270218T192700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24565@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: French\nSubtitles: Not listed\nDirector: Morit
  z de Hadeln\, Walter Marti\, Sandro Bertossa\nYear: 1963\nDuration: 57 min
@@ -2984,15 +3003,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/le-pele
-X-CINEMATHEQUE-BROADCAST:148497
+X-CINEMATHEQUE-BROADCAST:149476
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soleil rouge
 DTSTART;TZID=Europe/Zurich:20270218T200000
 DTEND;TZID=Europe/Zurich:20270218T215200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24449@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Te
  rence Young\nYear: 1971\nDuration: 112 min\nCycle: Rétrospective Ursula A
  ndress\nFormat: Digital cinema\n\nCheck audio. Ticketack lists the same la
@@ -3003,15 +3022,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24449
-X-CINEMATHEQUE-BROADCAST:148498
+X-CINEMATHEQUE-BROADCAST:149477
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Microcosmos
 DTSTART;TZID=Europe/Zurich:20270219T143000
 DTEND;TZID=Europe/Zurich:20270219T154500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24505@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Claude Nuridsany\,
   Marie Pérennou\nYear: 1996\nDuration: 75 min\nCycle: Rétrospective Anim
  aux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -3021,15 +3040,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24505
-X-CINEMATHEQUE-BROADCAST:148499
+X-CINEMATHEQUE-BROADCAST:149478
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un jour un chat
 DTSTART;TZID=Europe/Zurich:20270219T173000
 DTEND;TZID=Europe/Zurich:20270219T191500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24484@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
  nch\nDirector: Vojtěch Jasný\nYear: 1963\nDuration: 105 min\nCycle: Rét
  rospective Animaux\nFormat: Digital cinema\n\nFilm information: https://li
@@ -3039,15 +3058,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24484
-X-CINEMATHEQUE-BROADCAST:148500
+X-CINEMATHEQUE-BROADCAST:149479
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Step Up
 DTSTART;TZID=Europe/Zurich:20270219T180000
 DTEND;TZID=Europe/Zurich:20270219T194400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24428@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Anne Fle
  tcher\nYear: 2006\nDuration: 104 min\nCycle: Rap! (2e partie)\nFormat: 35m
  m\n\nFilm information: https://live.cinematheque.ch/films/sexy-dance\n\nTi
@@ -3056,15 +3075,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24428
-X-CINEMATHEQUE-BROADCAST:148501
+X-CINEMATHEQUE-BROADCAST:149480
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L’ultima chance
 DTSTART;TZID=Europe/Zurich:20270219T200000
 DTEND;TZID=Europe/Zurich:20270219T214200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24465@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Italian\nSubtitles: French\, German\nDirector: Maurizio
   Lucidi\nYear: 1973\nDuration: 102 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l
@@ -3074,15 +3093,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24465
-X-CINEMATHEQUE-BROADCAST:148502
+X-CINEMATHEQUE-BROADCAST:149481
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:California Schemin’
 DTSTART;TZID=Europe/Zurich:20270219T204500
 DTEND;TZID=Europe/Zurich:20270219T223200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24446@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: James McAvoy\nYea
  r: 2025\nDuration: 107 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/california-schem
@@ -3091,15 +3110,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24446
-X-CINEMATHEQUE-BROADCAST:148503
+X-CINEMATHEQUE-BROADCAST:149482
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Roi lion
 DTSTART;TZID=Europe/Zurich:20270220T150000
 DTEND;TZID=Europe/Zurich:20270220T162800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24499@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Roger
   Allers\, Rob Minkoff\nYear: 1994\nDuration: 88 min\nCycles: Rétrospectiv
  e Animaux · Les films Travelling avec la RTS · Ciné-familles (janvier-f
@@ -3110,15 +3129,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24499
-X-CINEMATHEQUE-BROADCAST:148504
+X-CINEMATHEQUE-BROADCAST:149483
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Klassezämekunft
 DTSTART;TZID=Europe/Zurich:20270220T163000
 DTEND;TZID=Europe/Zurich:20270220T175500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24469@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: German\nSubtitles: French\nDirector: Walter Deuber\, Pe
  ter Stierlin\nYear: 1988\nDuration: 85 min\nCycle: Rétrospective Ursula A
  ndress\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
@@ -3128,15 +3147,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24469
-X-CINEMATHEQUE-BROADCAST:148505
+X-CINEMATHEQUE-BROADCAST:149484
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:White God
 DTSTART;TZID=Europe/Zurich:20270220T171500
 DTEND;TZID=Europe/Zurich:20270220T191600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24472@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Hungarian\nSubtitles: French\nDirector: Kornél Mundruc
  zó\nYear: 2014\nDuration: 121 min\nCycle: Rétrospective Animaux\nFormat:
   Digital cinema\n\nFilm information: https://live.cinematheque.ch/films/fe
@@ -3146,15 +3165,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24472
-X-CINEMATHEQUE-BROADCAST:148506
+X-CINEMATHEQUE-BROADCAST:149485
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La decima vittima
 DTSTART;TZID=Europe/Zurich:20270220T200000
 DTEND;TZID=Europe/Zurich:20270220T213300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24455@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: El
  io Petri\nYear: 1965\nDuration: 93 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: Digital cinema\n\nCheck audio. Ticketack lists the same langua
@@ -3165,15 +3184,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24455
-X-CINEMATHEQUE-BROADCAST:148507
+X-CINEMATHEQUE-BROADCAST:149486
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pretty Woman
 DTSTART;TZID=Europe/Zurich:20270220T204500
 DTEND;TZID=Europe/Zurich:20270220T224500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24556@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Garry Marshall\nY
  ear: 1990\nDuration: 120 min\nCycles: "Pretty Woman" film de la Saint-Vale
  ntin · Les films Travelling avec la RTS\nFormat: Digital cinema\n\nFilm i
@@ -3183,15 +3202,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24556
-X-CINEMATHEQUE-BROADCAST:148508
+X-CINEMATHEQUE-BROADCAST:149487
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dupont Lajoie
 DTSTART;TZID=Europe/Zurich:20270221T141500
 DTEND;TZID=Europe/Zurich:20270221T155600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24557@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Yves Boisset\n
  Year: 1975\nDuration: 101 min\nCycle: Les films Travelling avec la RTS\nFo
  rmat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/dupont-
@@ -3200,15 +3219,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24557
-X-CINEMATHEQUE-BROADCAST:148509
+X-CINEMATHEQUE-BROADCAST:149488
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Enfants loups\, Ame et Yuki
 DTSTART;TZID=Europe/Zurich:20270221T150000
 DTEND;TZID=Europe/Zurich:20270221T163700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24521@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Mamor
  u Hosoda\nYear: 2012\nDuration: 97 min\nCycles: Rétrospective Animaux · 
  Ciné-familles (janvier-février)\nFormat: Digital cinema\n\nFilm informat
@@ -3219,15 +3238,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24521
-X-CINEMATHEQUE-BROADCAST:148510
+X-CINEMATHEQUE-BROADCAST:149489
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dr. No
 DTSTART;TZID=Europe/Zurich:20270221T173000
 DTEND;TZID=Europe/Zurich:20270221T192000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24452@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Terence Young\nYe
  ar: 1962\nDuration: 110 min\nCycle: Rétrospective Ursula Andress\nFormat:
   Digital cinema\n\nFilm information: https://live.cinematheque.ch/films/ja
@@ -3237,15 +3256,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24452
-X-CINEMATHEQUE-BROADCAST:148511
+X-CINEMATHEQUE-BROADCAST:149490
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gimme the Loot
 DTSTART;TZID=Europe/Zurich:20270221T181500
 DTEND;TZID=Europe/Zurich:20270221T193600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24434@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Adam Leon\nYear: 
  2012\nDuration: 81 min\nCycle: Rap! (2e partie)\nFormat: Digital cinema\n
  \nFilm information: https://live.cinematheque.ch/films/gimme-the-loot\n\nT
@@ -3254,15 +3273,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24434
-X-CINEMATHEQUE-BROADCAST:148512
+X-CINEMATHEQUE-BROADCAST:149491
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Romeo + Juliet
 DTSTART;TZID=Europe/Zurich:20270224T180000
 DTEND;TZID=Europe/Zurich:20270224T200000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24560@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\, German\nDirector:
   Baz Luhrmann\nYear: 1996\nDuration: 120 min\nCycles: Soirée avec l’Op
@@ -3273,15 +3292,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/romeo-juliet
-X-CINEMATHEQUE-BROADCAST:148513
+X-CINEMATHEQUE-BROADCAST:149492
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wallace & Gromit: The Curse of the Were-Rabbit
 DTSTART;TZID=Europe/Zurich:20270224T200000
 DTEND;TZID=Europe/Zurich:20270224T212400
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24516@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Nick Par
  k\nYear: 2005\nDuration: 84 min\nCycle: Rétrospective Animaux\nFormat: 35
  mm\n\nFilm information: https://live.cinematheque.ch/films/wallace-gromit-
@@ -3291,15 +3310,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24516
-X-CINEMATHEQUE-BROADCAST:148514
+X-CINEMATHEQUE-BROADCAST:149493
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Blue Max
 DTSTART;TZID=Europe/Zurich:20270225T173000
 DTEND;TZID=Europe/Zurich:20270225T200500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24459@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: John Gui
  llermin\nYear: 1966\nDuration: 155 min\nCycle: Rétrospective Ursula Andre
  ss\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l
@@ -3309,15 +3328,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24459
-X-CINEMATHEQUE-BROADCAST:148515
+X-CINEMATHEQUE-BROADCAST:149494
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Roots of Madness
 DTSTART;TZID=Europe/Zurich:20270225T200000
 DTEND;TZID=Europe/Zurich:20270225T214700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24536@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: German\nSubtitles: English\, French\nDirector:
   Edgar Hagen\nYear: 2026\nDuration: 107 min\nCycle: Avant-première "The R
@@ -3328,16 +3347,16 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/the-roots-of-madness
-X-CINEMATHEQUE-BROADCAST:148516
+X-CINEMATHEQUE-BROADCAST:149495
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Néoréalisme et nouveaux réalismes au sortir de la Seconde Guerr
  e mondiale
 DTSTART;TZID=Europe/Zurich:20270226T140000
 DTEND;TZID=Europe/Zurich:20270226T170000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:broadcast-148352@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nLecturer: Laurent Le For
  estier\nDuration: 180 min\nCycle: Introduction à l’histoire du cinéma 
  (janvier-février)\nFormat: Digital cinema\n\nFilm information: https://li
@@ -3348,15 +3367,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/neorealisme-et-nouveaux-realismes-a
  u-sortir-de-la-seconde-guerre-mondiale
-X-CINEMATHEQUE-BROADCAST:148517
+X-CINEMATHEQUE-BROADCAST:149496
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Southern Star
 DTSTART;TZID=Europe/Zurich:20270226T143000
 DTEND;TZID=Europe/Zurich:20270226T161500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24461@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: French\, German\nDirector: Sidney Ha
  yers\nYear: 1969\nDuration: 105 min\nCycle: Rétrospective Ursula Andress
  \nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l-e
@@ -3366,15 +3385,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24461
-X-CINEMATHEQUE-BROADCAST:148518
+X-CINEMATHEQUE-BROADCAST:149497
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cow
 DTSTART;TZID=Europe/Zurich:20270226T174500
 DTEND;TZID=Europe/Zurich:20270226T191800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24528@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Andrea Arnold\nYe
  ar: 2021\nDuration: 93 min\nCycle: Rétrospective Animaux\nFormat: Digital
   cinema\n\nFilm information: https://live.cinematheque.ch/films/cow\n\nTic
@@ -3383,15 +3402,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24528
-X-CINEMATHEQUE-BROADCAST:148519
+X-CINEMATHEQUE-BROADCAST:149498
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Perfect Friday
 DTSTART;TZID=Europe/Zurich:20270226T200000
 DTEND;TZID=Europe/Zurich:20270226T213300
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24463@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Peter Ha
  ll\nYear: 1970\nDuration: 93 min\nCycle: Rétrospective Ursula Andress\nFo
  rmat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/l-arnaq
@@ -3400,15 +3419,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24463
-X-CINEMATHEQUE-BROADCAST:148520
+X-CINEMATHEQUE-BROADCAST:149499
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghost Dog: The Way of the Samurai
 DTSTART;TZID=Europe/Zurich:20270226T204500
 DTEND;TZID=Europe/Zurich:20270226T224100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24418@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Jim Jarm
  usch\nYear: 1999\nDuration: 116 min\nCycles: Rap! (2e partie) · Les films
   Travelling avec la RTS\nFormat: 35mm\n\nFilm information: https://live.ci
@@ -3418,15 +3437,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24418
-X-CINEMATHEQUE-BROADCAST:148521
+X-CINEMATHEQUE-BROADCAST:149500
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dr. No
 DTSTART;TZID=Europe/Zurich:20270227T140000
 DTEND;TZID=Europe/Zurich:20270227T155000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24453@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Terence Young\nYe
  ar: 1962\nDuration: 110 min\nCycle: Rétrospective Ursula Andress\nFormat:
   Digital cinema\n\nFilm information: https://live.cinematheque.ch/films/ja
@@ -3436,15 +3455,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24453
-X-CINEMATHEQUE-BROADCAST:148522
+X-CINEMATHEQUE-BROADCAST:149501
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soleil rouge
 DTSTART;TZID=Europe/Zurich:20270227T150000
 DTEND;TZID=Europe/Zurich:20270227T165200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24450@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Te
  rence Young\nYear: 1971\nDuration: 112 min\nCycle: Rétrospective Ursula A
  ndress\nFormat: Digital cinema\n\nCheck audio. Ticketack lists the same la
@@ -3455,15 +3474,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24450
-X-CINEMATHEQUE-BROADCAST:148523
+X-CINEMATHEQUE-BROADCAST:149502
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dupont Lajoie
 DTSTART;TZID=Europe/Zurich:20270227T163000
 DTEND;TZID=Europe/Zurich:20270227T181100
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24558@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Yves Boisset\n
  Year: 1975\nDuration: 101 min\nCycle: Les films Travelling avec la RTS\nFo
  rmat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/dupont-
@@ -3472,15 +3491,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24558
-X-CINEMATHEQUE-BROADCAST:148524
+X-CINEMATHEQUE-BROADCAST:149503
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eega\, la mouche vengeresse
 DTSTART;TZID=Europe/Zurich:20270227T174500
 DTEND;TZID=Europe/Zurich:20270227T195900
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24525@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Hindi\nSubtitles: French\nDirector: S. S. Rajamouli\nYe
  ar: 2012\nDuration: 134 min\nCycle: Rétrospective Animaux\nFormat: Digita
  l cinema\n\nFilm information: https://live.cinematheque.ch/films/eega\n\nT
@@ -3489,15 +3508,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24525
-X-CINEMATHEQUE-BROADCAST:148525
+X-CINEMATHEQUE-BROADCAST:149504
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige
 DTSTART;TZID=Europe/Zurich:20270227T203000
 DTEND;TZID=Europe/Zurich:20270227T224000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24545@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Event
 DESCRIPTION:Event\n\nAudio: English\nSubtitles: French\, German\nDirector:
   Christopher Nolan\nYear: 2006\nDuration: 130 min\nCycle: La magie au muda
@@ -3508,15 +3527,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://live.cinematheque.ch/films/le-prestige
-X-CINEMATHEQUE-BROADCAST:148526
+X-CINEMATHEQUE-BROADCAST:149505
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Microcosmos
 DTSTART;TZID=Europe/Zurich:20270228T141500
 DTEND;TZID=Europe/Zurich:20270228T153000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24506@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Claude Nuridsany\,
   Marie Pérennou\nYear: 1996\nDuration: 75 min\nCycle: Rétrospective Anim
  aux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
@@ -3526,15 +3545,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24506
-X-CINEMATHEQUE-BROADCAST:148527
+X-CINEMATHEQUE-BROADCAST:149506
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Burn After Reading
 DTSTART;TZID=Europe/Zurich:20270228T150000
 DTEND;TZID=Europe/Zurich:20270228T163600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24559@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Joel Coe
  n\, Ethan Coen\nYear: 2008\nDuration: 96 min\nCycle: Les films Travelling 
  avec la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.c
@@ -3544,15 +3563,15 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24559
-X-CINEMATHEQUE-BROADCAST:148528
+X-CINEMATHEQUE-BROADCAST:149507
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bellissima
 DTSTART;TZID=Europe/Zurich:20270228T163000
 DTEND;TZID=Europe/Zurich:20270228T182600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24540@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: Italian\nSubtitles: French\nDirector: Luchino Visconti
  \nYear: 1951\nDuration: 116 min\nCycle: Locarno 80\nFormat: Digital cinema
  \n\nFilm information: https://live.cinematheque.ch/films/bellissima\n\nTic
@@ -3561,15 +3580,15 @@ LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24540
-X-CINEMATHEQUE-BROADCAST:148529
+X-CINEMATHEQUE-BROADCAST:149508
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:California Schemin’
 DTSTART;TZID=Europe/Zurich:20270228T180000
 DTEND;TZID=Europe/Zurich:20270228T194700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261223T173658Z
 UID:ticketack-24447@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: English\nSubtitles: French\nDirector: James McAvoy\nYea
  r: 2025\nDuration: 107 min\nCycle: Rap! (2e partie)\nFormat: Digital cinem
  a\n\nFilm information: https://live.cinematheque.ch/films/california-schem
@@ -3578,6 +3597,6 @@ LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
 URL:https://cinematheque.ticketack.com/screening/buy/24447
-X-CINEMATHEQUE-BROADCAST:148530
+X-CINEMATHEQUE-BROADCAST:149509
 END:VEVENT
 END:VCALENDAR
