@@ -411,18 +411,17 @@ BEGIN:VEVENT
 SUMMARY:Yo Mama
 DTSTART;TZID=Europe/Zurich:20261226T143000
 DTEND;TZID=Europe/Zurich:20261226T160700
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261226T164137Z
 UID:ticketack-24310@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Amadou Mariko
  \, Leïla Sy\nYear: 2023\nDuration: 97 min\nCycle: Rap! (1ère partie)\nFo
  rmat: Digital cinema\n\nFilm information: https://live.cinematheque.ch/fil
- ms/yo-mama\n\nTickets: https://cinematheque.ticketack.com/screening/buy/24
- 310
+ ms/yo-mama
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24310
+URL:https://live.cinematheque.ch/films/yo-mama
 X-CINEMATHEQUE-BROADCAST:148660
 END:VEVENT
 BEGIN:VEVENT
