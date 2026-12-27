@@ -499,53 +499,51 @@ BEGIN:VEVENT
 SUMMARY:High Noon
 DTSTART;TZID=Europe/Zurich:20261227T143000
 DTEND;TZID=Europe/Zurich:20261227T155500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261227T170943Z
 UID:ticketack-24323@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Fred Zinnemann\nY
- ear: 1952\nDuration: 85 min\nCycle: Rétrospective Locarno\nFormat: Digita
- l cinema\n\nFilm information: https://live.cinematheque.ch/films/le-train-
- sifflera-trois-fois\n\nTickets: https://cinematheque.ticketack.com/screeni
- ng/buy/24323
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Fred Zinnemann\nYear: 1952\nDuration: 85 min\nCycle: Rétro
+ spective Locarno\nFormat: Digital cinema\n\nFilm information: https://live
+ .cinematheque.ch/films/le-train-sifflera-trois-fois
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24323
+URL:https://live.cinematheque.ch/films/le-train-sifflera-trois-fois
 X-CINEMATHEQUE-BROADCAST:148665
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shrek
 DTSTART;TZID=Europe/Zurich:20261227T150000
 DTEND;TZID=Europe/Zurich:20261227T163000
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261227T170943Z
 UID:ticketack-24377@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Andre
  w Adamson\, Vicky Jenson\nYear: 2001\nDuration: 90 min\nCycle: Ciné-famil
  les (nov-déc)\nFormat: 35mm\n\nFilm information: https://live.cinemathequ
- e.ch/films/shrek\n\nTickets: https://cinematheque.ticketack.com/screening/
- buy/24377
+ e.ch/films/shrek
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24377
+URL:https://live.cinematheque.ch/films/shrek
 X-CINEMATHEQUE-BROADCAST:148666
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rheingold
 DTSTART;TZID=Europe/Zurich:20261227T170000
 DTEND;TZID=Europe/Zurich:20261227T191800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261227T170943Z
 UID:ticketack-24305@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: German\nSubtitles: French\nDirector: Fatih Akin\nYear: 
- 2022\nDuration: 138 min\nCycle: Rap! (1ère partie)\nFormat: Digital cinem
- a\n\nFilm information: https://live.cinematheque.ch/films/rheingold\n\nTic
- kets: https://cinematheque.ticketack.com/screening/buy/24305
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Fatih Akin\nYear: 2022\nDuration: 138 min\nCycle: Rap! (1è
+ re partie)\nFormat: Digital cinema\n\nFilm information: https://live.cinem
+ atheque.ch/films/rheingold
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24305
+URL:https://live.cinematheque.ch/films/rheingold
 X-CINEMATHEQUE-BROADCAST:148667
 END:VEVENT
 BEGIN:VEVENT
