@@ -587,52 +587,51 @@ BEGIN:VEVENT
 SUMMARY:On the Waterfront
 DTSTART;TZID=Europe/Zurich:20261230T143000
 DTEND;TZID=Europe/Zurich:20261230T161800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261230T180232Z
 UID:ticketack-24326@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Elia Kazan\nYear:
-  1954\nDuration: 108 min\nCycle: Rétrospective Locarno\nFormat: Digital c
- inema\n\nFilm information: https://live.cinematheque.ch/films/sur-les-quai
- s\n\nTickets: https://cinematheque.ticketack.com/screening/buy/24326
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Elia Kazan\nYear: 1954\nDuration: 108 min\nCycle: Rétrospe
+ ctive Locarno\nFormat: Digital cinema\n\nFilm information: https://live.ci
+ nematheque.ch/films/sur-les-quais
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24326
+URL:https://live.cinematheque.ch/films/sur-les-quais
 X-CINEMATHEQUE-BROADCAST:148670
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beat Street
 DTSTART;TZID=Europe/Zurich:20261230T170000
 DTEND;TZID=Europe/Zurich:20261230T184600
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261230T180232Z
 UID:ticketack-24281@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Stan Lat
- han\nYear: 1984\nDuration: 106 min\nCycle: Rap! (1ère partie)\nFormat: 35
- mm\n\nFilm information: https://live.cinematheque.ch/films/beat-street\n\n
- Tickets: https://cinematheque.ticketack.com/screening/buy/24281
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Stan Lathan\nYear: 1984\nDuration: 106 min\nCycle:
+  Rap! (1ère partie)\nFormat: 35mm\n\nFilm information: https://live.cinem
+ atheque.ch/films/beat-street
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24281
+URL:https://live.cinematheque.ch/films/beat-street
 X-CINEMATHEQUE-BROADCAST:148671
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Perfect Days
 DTSTART;TZID=Europe/Zurich:20261230T174500
 DTEND;TZID=Europe/Zurich:20261230T194800
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261230T180232Z
 UID:ticketack-24275@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: Japanese\nSubtitles: French\, German\nDirector: Wim Wen
- ders\nYear: 2023\nDuration: 123 min\nCycle: Rétrospective Wim Wenders (2e
-  partie)\nFormat: Digital cinema\n\nFilm information: https://live.cinemat
- heque.ch/films/perfect-days\n\nTickets: https://cinematheque.ticketack.com
- /screening/buy/24275
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Wim Wenders\nYear: 2023\nDuration: 123 min\nCycle:
+  Rétrospective Wim Wenders (2e partie)\nFormat: Digital cinema\n\nFilm in
+ formation: https://live.cinematheque.ch/films/perfect-days
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24275
+URL:https://live.cinematheque.ch/films/perfect-days
 X-CINEMATHEQUE-BROADCAST:148672
 END:VEVENT
 BEGIN:VEVENT
