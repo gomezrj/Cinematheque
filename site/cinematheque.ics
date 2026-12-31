@@ -675,52 +675,51 @@ BEGIN:VEVENT
 SUMMARY:Boyz n the Hood
 DTSTART;TZID=Europe/Zurich:20261231T143000
 DTEND;TZID=Europe/Zurich:20261231T162200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261231T180945Z
 UID:ticketack-24287@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: John Sin
- gleton\nYear: 1991\nDuration: 112 min\nCycle: Rap! (1ère partie)\nFormat:
-  35mm\n\nFilm information: https://live.cinematheque.ch/films/boyz-n-the-h
- ood\n\nTickets: https://cinematheque.ticketack.com/screening/buy/24287
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: John Singleton\nYear: 1991\nDuration: 112 min\nCyc
+ le: Rap! (1ère partie)\nFormat: 35mm\n\nFilm information: https://live.ci
+ nematheque.ch/films/boyz-n-the-hood
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24287
+URL:https://live.cinematheque.ch/films/boyz-n-the-hood
 X-CINEMATHEQUE-BROADCAST:148675
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Celui qui doit mourir
 DTSTART;TZID=Europe/Zurich:20261231T150000
 DTEND;TZID=Europe/Zurich:20261231T170200
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261231T180945Z
 UID:ticketack-24331@cinematheque-lausanne.local
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Jules Dassin\n
  Year: 1957\nDuration: 122 min\nCycle: Rétrospective Locarno\nFormat: Digi
  tal cinema\n\nFilm information: https://live.cinematheque.ch/films/he-who-
- must-die\n\nTickets: https://cinematheque.ticketack.com/screening/buy/2433
- 1
+ must-die
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24331
+URL:https://live.cinematheque.ch/films/he-who-must-die
 X-CINEMATHEQUE-BROADCAST:148676
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Do The Right Thing
 DTSTART;TZID=Europe/Zurich:20261231T174500
 DTEND;TZID=Europe/Zurich:20261231T194500
-DTSTAMP:20261217T165939Z
+DTSTAMP:20261231T180945Z
 UID:ticketack-24284@cinematheque-lausanne.local
-SEQUENCE:1
-DESCRIPTION:Audio: English\nSubtitles: French\nDirector: Spike Lee\nYear: 
- 1989\nDuration: 120 min\nCycle: Rap! (1ère partie)\nFormat: Digital cinem
- a\n\nFilm information: https://live.cinematheque.ch/films/do-the-right-thi
- ng\n\nTickets: https://cinematheque.ticketack.com/screening/buy/24284
+SEQUENCE:2
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Spike Lee\nYear: 1989\nDuration: 120 min\nCycle: Rap! (1èr
+ e partie)\nFormat: Digital cinema\n\nFilm information: https://live.cinema
+ theque.ch/films/do-the-right-thing
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24284
+URL:https://live.cinematheque.ch/films/do-the-right-thing
 X-CINEMATHEQUE-BROADCAST:148677
 END:VEVENT
 BEGIN:VEVENT
