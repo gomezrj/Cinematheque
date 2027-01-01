@@ -763,73 +763,69 @@ BEGIN:VEVENT
 SUMMARY:La Vache et le Prisonnier
 DTSTART;TZID=Europe/Zurich:20270101T141500
 DTEND;TZID=Europe/Zurich:20270101T161400
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270101T183233Z
 UID:ticketack-24479@cinematheque-lausanne.local
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Audio: French\nSubtitles: Not listed\nDirector: Henri Verneuil
  \nYear: 1959\nDuration: 119 min\nCycle: Rétrospective Animaux\nFormat: Di
  gital cinema\n\nFilm information: https://live.cinematheque.ch/films/la-va
- che-et-le-prisonnier\n\nTickets: https://cinematheque.ticketack.com/screen
- ing/buy/24479
+ che-et-le-prisonnier
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24479
+URL:https://live.cinematheque.ch/films/la-vache-et-le-prisonnier
 X-CINEMATHEQUE-BROADCAST:149344
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wallace et Gromit : Le Mystère du lapin-garou
 DTSTART;TZID=Europe/Zurich:20270101T150000
 DTEND;TZID=Europe/Zurich:20270101T162400
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270101T183233Z
 UID:ticketack-24513@cinematheque-lausanne.local
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Audio: French (dubbed)\nSubtitles: Not listed\nDirector: Nick 
  Park\nYear: 2005\nDuration: 84 min\nCycle: Rétrospective Animaux\nFormat:
   35mm\n\nFilm information: https://live.cinematheque.ch/films/wallace-et-g
- romit-le-mystere-du-lapin-garou-version-francaise\n\nTickets: https://cine
- matheque.ticketack.com/screening/buy/24513
+ romit-le-mystere-du-lapin-garou-version-francaise
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24513
+URL:https://live.cinematheque.ch/films/wallace-et-gromit-le-mystere-du-lap
+ in-garou-version-francaise
 X-CINEMATHEQUE-BROADCAST:149345
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gorillas in the Mist: The Story of Dian Fossey
 DTSTART;TZID=Europe/Zurich:20270101T171500
 DTEND;TZID=Europe/Zurich:20270101T192400
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270101T183233Z
 UID:ticketack-24494@cinematheque-lausanne.local
-SEQUENCE:2
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Michael 
- Apted\nYear: 1988\nDuration: 129 min\nCycle: Rétrospective Animaux\nForma
- t: 35mm\n\nFilm information: https://live.cinematheque.ch/films/gorilles-d
- ans-la-brume\n\nTickets: https://cinematheque.ticketack.com/screening/buy/
- 24494
+SEQUENCE:3
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Michael Apted\nYear: 1988\nDuration: 129 min\nCycl
+ e: Rétrospective Animaux\nFormat: 35mm\n\nFilm information: https://live.
+ cinematheque.ch/films/gorilles-dans-la-brume
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24494
+URL:https://live.cinematheque.ch/films/gorilles-dans-la-brume
 X-CINEMATHEQUE-BROADCAST:149346
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Haut et Fort
 DTSTART;TZID=Europe/Zurich:20270101T180000
 DTEND;TZID=Europe/Zurich:20270101T194100
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270101T183233Z
 UID:ticketack-24441@cinematheque-lausanne.local
-SEQUENCE:2
-DESCRIPTION:Audio: French (per Ticketack)\nSubtitles: French\nDirector: Na
- bil Ayouch\nYear: 2021\nDuration: 101 min\nCycle: Rap! (2e partie)\nFormat
- : Digital cinema\n\nCheck audio. Ticketack lists the same language for aud
- io and subtitles. The programme only says original version.\n\nFilm inform
- ation: https://live.cinematheque.ch/films/haut-et-fort\n\nTickets: https:/
- /cinematheque.ticketack.com/screening/buy/24441
+SEQUENCE:3
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\nDirector: Nabil Ayouch\nYear: 2021\nDuration: 101 min\nCycle: Rap! (2
+ e partie)\nFormat: Digital cinema\n\nFilm information: https://live.cinema
+ theque.ch/films/haut-et-fort
 LOCATION:CAP 2 – Capitole\, Salle Lucienne Schnegg\nAvenue du Théâtre 
  6\, 1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24441
+URL:https://live.cinematheque.ch/films/haut-et-fort
 X-CINEMATHEQUE-BROADCAST:149347
 END:VEVENT
 BEGIN:VEVENT
