@@ -849,36 +849,34 @@ BEGIN:VEVENT
 SUMMARY:Microcosmos
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T161500
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270102T170709Z
 UID:ticketack-24503@cinematheque-lausanne.local
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Audio: French\nSubtitles: German\nDirector: Claude Nuridsany\,
   Marie Pérennou\nYear: 1996\nDuration: 75 min\nCycle: Rétrospective Anim
  aux\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/films/
- microcosmos-le-peuple-de-l-herbe\n\nTickets: https://cinematheque.ticketac
- k.com/screening/buy/24503
+ microcosmos-le-peuple-de-l-herbe
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24503
+URL:https://live.cinematheque.ch/films/microcosmos-le-peuple-de-l-herbe
 X-CINEMATHEQUE-BROADCAST:149349
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The NeverEnding Story
 DTSTART;TZID=Europe/Zurich:20270102T170000
 DTEND;TZID=Europe/Zurich:20270102T183300
-DTSTAMP:20261223T173658Z
+DTSTAMP:20270102T170709Z
 UID:ticketack-24568@cinematheque-lausanne.local
-SEQUENCE:2
-DESCRIPTION:Audio: English\nSubtitles: French\, German\nDirector: Wolfgang
-  Petersen\nYear: 1984\nDuration: 93 min\nCycle: Les films Travelling avec 
- la RTS\nFormat: 35mm\n\nFilm information: https://live.cinematheque.ch/fil
- ms/l-histoire-sans-fin\n\nTickets: https://cinematheque.ticketack.com/scre
- ening/buy/24568
+SEQUENCE:3
+DESCRIPTION:Audio: Original version\, language unspecified\nSubtitles: Fre
+ nch\, German\nDirector: Wolfgang Petersen\nYear: 1984\nDuration: 93 min\nC
+ ycle: Les films Travelling avec la RTS\nFormat: 35mm\n\nFilm information: 
+ https://live.cinematheque.ch/films/l-histoire-sans-fin
 LOCATION:CAP 1 – Capitole\, Salle Freddy Buache\nAvenue du Théâtre 6\,
   1005 Lausanne\, Switzerland
 TRANSP:TRANSPARENT
-URL:https://cinematheque.ticketack.com/screening/buy/24568
+URL:https://live.cinematheque.ch/films/l-histoire-sans-fin
 X-CINEMATHEQUE-BROADCAST:149350
 END:VEVENT
 BEGIN:VEVENT
